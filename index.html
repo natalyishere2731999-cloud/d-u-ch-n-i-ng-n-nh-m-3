@@ -1,0 +1,4366 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dấu Chân Đại Ngàn – Hành Trình Khám Phá Văn Hóa Ê Đê Xưa</title>
+  <meta name="description" content="Bảo tàng văn hóa trực tuyến khám phá đời sống, kiến trúc nhà dài, trang phục thổ cẩm, cồng chiêng, chế độ mẫu hệ và nghệ thuật kể Khan của người Ê Đê xưa." />
+  <meta property="og:title" content="Dấu Chân Đại Ngàn – Hành Trình Khám Phá Văn Hóa Ê Đê Xưa" />
+  <meta property="og:description" content="Hành trình khám phá đời sống và văn hóa người Ê Đê xưa qua bản đồ 5 trạm tương tác." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Lora:ital,wght@0,400;0,600;1,400&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-cream: #f8f3e8;
+      --bg-paper: #f1e8d6;
+      --bg-card: #fcf9f2;
+      --bg-wood-deep: #26160d;
+      --bg-wood: #3d2416;
+      --bg-wood-soft: #543422;
+      --ochre: #b57c1c;
+      --ochre-light: #d9a441;
+      --brocade-red: #9c2b23;
+      --brocade-red-hover: #7f2019;
+      --forest-moss: #2f4f38;
+      --text-main: #23160f;
+      --text-muted: #5d493a;
+      --text-light: #f9f4ea;
+      --border-hairline: rgba(61, 36, 22, 0.14);
+      --border-strong: rgba(61, 36, 22, 0.28);
+      --shadow-card: 0 12px 32px -12px rgba(38, 22, 13, 0.16);
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 14px;
+      --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+      --font-body: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+      --font-verse: 'Lora', Georgia, serif;
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: var(--font-body);
+      color: var(--text-main);
+      background-color: var(--bg-cream);
+      background-image:
+        radial-gradient(circle at 12% 18%, rgba(181, 124, 28, 0.06), transparent 36%),
+        radial-gradient(circle at 88% 72%, rgba(156, 43, 35, 0.05), transparent 42%);
+      line-height: 1.65;
+      overflow-x: hidden;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--brocade-red);
+      outline-offset: 2px;
+    }
+
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    /* Authentic Ê Đê Brocade Strip (Ktêh pattern) */
+    .brocade-divider {
+      height: 10px;
+      width: 100%;
+      background-color: var(--bg-wood-deep);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='10' viewBox='0 0 48 10'%3E%3Crect width='48' height='10' fill='%2326160d'/%3E%3Cpath d='M0 5 L6 1 L12 5 L6 9 Z' fill='%239c2b23'/%3E%3Cpath d='M12 5 L18 1 L24 5 L18 9 Z' fill='%23d9a441'/%3E%3Cpath d='M24 5 L30 1 L36 5 L30 9 Z' fill='%239c2b23'/%3E%3Cpath d='M36 5 L42 1 L48 5 L42 9 Z' fill='%23f8f3e8'/%3E%3Ccircle cx='6' cy='5' r='1.3' fill='%23f8f3e8'/%3E%3Ccircle cx='30' cy='5' r='1.3' fill='%23d9a441'/%3E%3C/svg%3E");
+      background-repeat: repeat-x;
+      background-size: 48px 10px;
+      flex-shrink: 0;
+    }
+
+    /* Top Header: Clean 3-Zone Museum Bar */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background-color: rgba(248, 243, 232, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .header-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 24px;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+    }
+
+    .brand-mark {
+      background: none;
+      border: none;
+      padding: 6px 0;
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--bg-wood-deep);
+      white-space: nowrap;
+      flex-shrink: 0;
+      letter-spacing: -0.01em;
+      text-align: left;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .nav-link {
+      background: none;
+      border: none;
+      padding: 8px 2px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      white-space: nowrap;
+      flex-shrink: 0;
+      position: relative;
+      transition: color 180ms var(--ease-out);
+    }
+
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 2px;
+      height: 2px;
+      background-color: var(--brocade-red);
+      transform: scaleX(0);
+      transform-origin: center;
+      transition: transform 200ms var(--ease-out);
+    }
+
+    .nav-link:hover,
+    .nav-link[aria-current="page"] {
+      color: var(--bg-wood-deep);
+    }
+
+    .nav-link[aria-current="page"]::after,
+    .nav-link:hover::after {
+      transform: scaleX(1);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .btn-sound {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      min-height: 40px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background-color: var(--bg-card);
+      color: var(--bg-wood-deep);
+      font-size: 0.85rem;
+      font-weight: 500;
+      white-space: nowrap;
+      transition: background-color 180ms ease, border-color 180ms ease, transform 150ms ease;
+    }
+
+    .btn-sound:hover {
+      background-color: var(--bg-paper);
+      border-color: var(--bg-wood);
+    }
+
+    .btn-sound[aria-pressed="true"] {
+      background-color: var(--bg-wood-deep);
+      color: var(--text-light);
+      border-color: var(--bg-wood-deep);
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      background: var(--bg-card);
+      color: var(--bg-wood-deep);
+    }
+
+    .mobile-drawer {
+      display: none;
+      padding: 12px 24px 20px;
+      border-top: 1px solid var(--border-hairline);
+      background-color: var(--bg-cream);
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .mobile-drawer.open {
+      display: flex;
+    }
+
+    .mobile-drawer .nav-link {
+      text-align: left;
+      padding: 12px 4px;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    /* Main Container & View Transitions */
+    main {
+      flex: 1;
+      width: 100%;
+    }
+
+    .view-section {
+      display: none;
+      opacity: 0;
+      transform: translateY(10px);
+    }
+
+    .view-section.active {
+      display: block;
+      opacity: 1;
+      transform: translateY(0);
+      animation: viewSettle 160ms var(--ease-out);
+    }
+
+    @keyframes viewSettle {
+      from {
+        transform: translateY(6px);
+      }
+      to {
+        transform: translateY(0);
+      }
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Reusable Buttons */
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 13px 26px;
+      min-height: 46px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--brocade-red);
+      background-color: var(--brocade-red);
+      color: #fffaf2;
+      font-size: 0.95rem;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: background-color 180ms ease, transform 180ms var(--ease-out), box-shadow 180ms ease;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--brocade-red-hover);
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px -8px rgba(156, 43, 35, 0.5);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      min-height: 44px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background-color: var(--bg-card);
+      color: var(--bg-wood-deep);
+      font-size: 0.92rem;
+      font-weight: 500;
+      white-space: nowrap;
+      transition: background-color 180ms ease, border-color 180ms ease, transform 180ms var(--ease-out);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--bg-paper);
+      border-color: var(--bg-wood);
+      transform: translateY(-1px);
+    }
+
+    .btn-hero-ghost {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 24px;
+      min-height: 46px;
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(249, 244, 234, 0.55);
+      background-color: rgba(38, 22, 13, 0.48);
+      color: #fffaf2;
+      font-size: 0.95rem;
+      font-weight: 500;
+      white-space: nowrap;
+      backdrop-filter: blur(6px);
+      transition: background-color 180ms ease, border-color 180ms ease;
+    }
+
+    .btn-hero-ghost:hover {
+      background-color: rgba(38, 22, 13, 0.78);
+      border-color: #fffaf2;
+    }
+
+    /* HOME HERO */
+    .hero-banner {
+      position: relative;
+      min-height: 620px;
+      display: flex;
+      align-items: center;
+      background-color: var(--bg-wood-deep);
+      overflow: hidden;
+    }
+
+    .hero-bg-wrap {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+    }
+
+    .hero-bg-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 42%;
+    }
+
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        90deg,
+        rgba(24, 13, 7, 0.88) 0%,
+        rgba(24, 13, 7, 0.68) 52%,
+        rgba(24, 13, 7, 0.36) 100%
+      );
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 1200px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 84px 24px;
+    }
+
+    .hero-inner {
+      max-width: 680px;
+    }
+
+    .hero-kicker {
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ochre-light);
+      margin: 0 0 16px 0;
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.4rem, 5vw, 4rem);
+      line-height: 1.12;
+      font-weight: 700;
+      color: #fffaf0;
+      margin: 0 0 18px 0;
+      text-wrap: balance;
+      letter-spacing: 0.01em;
+    }
+
+    .hero-subtitle {
+      font-family: var(--font-verse);
+      font-size: clamp(1.08rem, 1.8vw, 1.32rem);
+      line-height: 1.6;
+      color: rgba(252, 246, 234, 0.92);
+      margin: 0 0 34px 0;
+      max-width: 56ch;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .hero-stagger {
+      opacity: 0;
+      transform: translateY(14px);
+      animation: heroReveal 650ms var(--ease-out) forwards;
+    }
+
+    .hero-stagger.d1 { animation-delay: 80ms; }
+    .hero-stagger.d2 { animation-delay: 180ms; }
+    .hero-stagger.d3 { animation-delay: 280ms; }
+    .hero-stagger.d4 { animation-delay: 380ms; }
+
+    @keyframes heroReveal {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Home Curatorial Highlights Strip */
+    .home-pillars {
+      padding: 56px 0 68px;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+    }
+
+    .pillar-item {
+      padding-top: 18px;
+      border-top: 1px solid var(--border-strong);
+    }
+
+    .pillar-num {
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      color: var(--brocade-red);
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .pillar-title {
+      font-family: var(--font-display);
+      font-size: 1.28rem;
+      margin: 0 0 10px 0;
+      color: var(--bg-wood-deep);
+    }
+
+    .pillar-text {
+      margin: 0;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    /* ABOUT VIEW */
+    .editorial-section {
+      padding: 56px 0 80px;
+    }
+
+    .editorial-header {
+      max-width: 780px;
+      margin-bottom: 40px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border-strong);
+    }
+
+    .section-kicker {
+      font-size: 0.8rem;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--brocade-red);
+      font-weight: 600;
+      margin: 0 0 10px 0;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.85rem, 3.2vw, 2.65rem);
+      line-height: 1.2;
+      color: var(--bg-wood-deep);
+      margin: 0 0 14px 0;
+      text-wrap: balance;
+    }
+
+    .section-lead {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      margin: 0;
+      max-width: 68ch;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 44px;
+      align-items: start;
+    }
+
+    .prose-block p {
+      margin: 0 0 18px 0;
+      max-width: 68ch;
+      line-height: 1.78;
+    }
+
+    .prose-dropcap::first-letter {
+      font-family: var(--font-display);
+      font-size: 3.1rem;
+      font-weight: 700;
+      float: left;
+      line-height: 0.88;
+      margin-right: 10px;
+      margin-top: 4px;
+      color: var(--brocade-red);
+    }
+
+    .curatorial-ledger {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 26px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .curatorial-ledger h3 {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      margin: 0 0 16px 0;
+      color: var(--bg-wood-deep);
+    }
+
+    .ledger-list {
+      margin: 0;
+      padding: 0;
+    }
+
+    .ledger-row {
+      display: grid;
+      grid-template-columns: 130px 1fr;
+      gap: 12px;
+      padding: 12px 0;
+      border-top: 1px solid var(--border-hairline);
+      font-size: 0.9rem;
+    }
+
+    .ledger-row dt {
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .ledger-row dd {
+      margin: 0;
+      color: var(--text-main);
+    }
+
+    /* JOURNEY MAP VIEW */
+    .map-section {
+      padding: 40px 0 72px;
+    }
+
+    .map-top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 28px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .progress-panel {
+      min-width: 280px;
+      flex: 0 1 400px;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 16px 20px;
+    }
+
+    .progress-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.88rem;
+      margin-bottom: 10px;
+    }
+
+    .progress-label {
+      font-weight: 600;
+      color: var(--bg-wood-deep);
+    }
+
+    .progress-count {
+      font-weight: 700;
+      color: var(--brocade-red);
+    }
+
+    .progress-track {
+      height: 10px;
+      width: 100%;
+      background-color: var(--bg-paper);
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid var(--border-hairline);
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--ochre) 0%, var(--brocade-red) 100%);
+      transition: width 400ms var(--ease-out);
+    }
+
+    .progress-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 14px;
+      margin-top: 12px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .link-action {
+      background: none;
+      border: none;
+      padding: 4px 0;
+      color: var(--brocade-red);
+      font-weight: 600;
+      font-size: 0.84rem;
+      white-space: nowrap;
+      flex-shrink: 0;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .link-action:hover {
+      color: var(--brocade-red-hover);
+    }
+
+    /* Illustrated Map Board */
+    .map-board {
+      position: relative;
+      background-color: #f3ead8;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+    }
+
+    .map-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      user-select: none;
+    }
+
+    .map-pins-layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+
+    .map-station-btn {
+      position: absolute;
+      transform: translate(-50%, -50%);
+      pointer-events: auto;
+      background: none;
+      border: none;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      z-index: 5;
+      transition: transform 200ms var(--ease-out);
+    }
+
+    .map-station-btn:hover,
+    .map-station-btn:focus-visible {
+      transform: translate(-50%, -54%) scale(1.04);
+      z-index: 15;
+    }
+
+    .pin-medallion {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background-color: var(--bg-card);
+      border: 2.5px solid var(--bg-wood);
+      box-shadow: 0 8px 18px rgba(38, 22, 13, 0.24);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--bg-wood-deep);
+      position: relative;
+      transition: background-color 200ms ease, border-color 200ms ease, color 200ms ease;
+    }
+
+    .map-station-btn:hover .pin-medallion {
+      background-color: var(--brocade-red);
+      border-color: #fff8eb;
+      color: #fff8eb;
+    }
+
+    .map-station-btn.visited .pin-medallion {
+      background-color: var(--ochre);
+      border-color: var(--bg-wood-deep);
+      color: #fffaf0;
+    }
+
+    .pin-num {
+      position: absolute;
+      top: -6px;
+      right: -6px;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background-color: var(--bg-wood-deep);
+      color: #fffaf0;
+      font-size: 0.72rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1.5px solid var(--bg-cream);
+    }
+
+    .map-station-btn.visited .pin-num {
+      background-color: var(--forest-moss);
+    }
+
+    .pin-label-card {
+      background-color: rgba(252, 249, 242, 0.96);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      padding: 6px 12px;
+      box-shadow: 0 4px 12px rgba(38, 22, 13, 0.14);
+      text-align: center;
+      max-width: 190px;
+    }
+
+    .pin-label-title {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--bg-wood-deep);
+      line-height: 1.25;
+    }
+
+    .pin-label-status {
+      display: block;
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .map-station-btn.visited .pin-label-status {
+      color: var(--forest-moss);
+      font-weight: 600;
+    }
+
+    /* Mobile / Accessible Station Trail List */
+    .station-cards-rail {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 14px;
+      margin-top: 22px;
+    }
+
+    .rail-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      min-height: 112px;
+      transition: border-color 180ms ease, transform 180ms var(--ease-out), background-color 180ms ease;
+    }
+
+    .rail-card:hover {
+      border-color: var(--brocade-red);
+      transform: translateY(-2px);
+      background-color: #fffdf8;
+    }
+
+    .rail-card.visited {
+      border-color: rgba(47, 79, 56, 0.42);
+      background-color: #f7faf5;
+    }
+
+    .rail-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .rail-card.visited .rail-card-status {
+      color: var(--forest-moss);
+    }
+
+    .rail-card-title {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--bg-wood-deep);
+      line-height: 1.3;
+    }
+
+    /* STATION DETAIL VIEW */
+    .station-section {
+      padding: 32px 0 80px;
+    }
+
+    .station-nav-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 20px;
+      margin-bottom: 32px;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .station-breadcrumb {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .station-hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      gap: 40px;
+      align-items: stretch;
+      margin-bottom: 48px;
+    }
+
+    .museum-figure {
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+    }
+
+    .museum-figure-frame {
+      position: relative;
+      background-color: var(--bg-paper);
+      min-height: 300px;
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .museum-figure-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      max-height: 440px;
+    }
+
+    .museum-figure-frame.portrait img {
+      object-fit: contain;
+      background-color: #f4ece0;
+      max-height: 460px;
+    }
+
+    .img-fallback {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 32px;
+      text-align: center;
+      color: var(--text-muted);
+      width: 100%;
+      height: 100%;
+    }
+
+    .museum-figure figcaption {
+      padding: 12px 18px;
+      font-family: var(--font-verse);
+      font-style: italic;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border-hairline);
+      background-color: var(--bg-card);
+    }
+
+    /* Documentary Real Photo Gallery & Archival Notice Cards */
+    .doc-gallery-section {
+      margin-bottom: 48px;
+    }
+
+    .doc-gallery-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px 16px;
+      margin-bottom: 18px;
+    }
+
+    .doc-gallery-note {
+      margin: 0;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .doc-gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .doc-gallery-grid.cols-2 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .doc-photo-card {
+      margin: 0;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 8px 20px rgba(38, 22, 13, 0.06);
+    }
+
+    .doc-photo-media {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      flex-shrink: 0;
+      background-color: var(--bg-paper);
+      overflow: hidden;
+    }
+
+    .doc-photo-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .doc-photo-media.portrait img {
+      object-fit: contain;
+      background-color: #f3ead9;
+    }
+
+    .doc-photo-body {
+      padding: 14px 16px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex: 1;
+    }
+
+    .doc-photo-tag {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--brocade-red);
+    }
+
+    .doc-photo-caption {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--text-main);
+      line-height: 1.55;
+    }
+
+    .doc-photo-source {
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1px solid var(--border-hairline);
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    .archival-notice-card {
+      background-color: var(--bg-paper);
+      border: 1.5px dashed var(--border-strong);
+      border-radius: var(--radius-md);
+      padding: 22px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 10px;
+      min-height: 250px;
+    }
+
+    .archival-notice-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--brocade-red);
+    }
+
+    .archival-notice-card h4 {
+      font-family: var(--font-display);
+      font-size: 1.06rem;
+      color: var(--bg-wood-deep);
+      margin: 0;
+      line-height: 1.35;
+    }
+
+    .archival-notice-card p {
+      margin: 0;
+      font-size: 0.87rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    .station-intro-col {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .station-ede-term {
+      font-family: var(--font-verse);
+      font-style: italic;
+      font-size: 1rem;
+      color: var(--ochre);
+      margin: 0 0 18px 0;
+    }
+
+    .station-lead-prose p {
+      margin: 0 0 16px 0;
+      color: var(--text-main);
+      line-height: 1.76;
+      max-width: 65ch;
+    }
+
+    /* Curatorial Fun Facts Row */
+    .facts-section {
+      margin-bottom: 48px;
+    }
+
+    .sub-heading {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      color: var(--bg-wood-deep);
+      margin: 0 0 18px 0;
+    }
+
+    .facts-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .fact-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 22px;
+    }
+
+    .fact-index {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--brocade-red);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .fact-card h4 {
+      font-family: var(--font-display);
+      font-size: 1.08rem;
+      margin: 0 0 8px 0;
+      color: var(--bg-wood-deep);
+    }
+
+    .fact-card p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      line-height: 1.62;
+    }
+
+    /* Interactive Workshop Panel inside Stations */
+    .interactive-lab {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .lab-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .lab-header h3 {
+      font-family: var(--font-display);
+      font-size: 1.42rem;
+      margin: 0;
+      color: var(--bg-wood-deep);
+    }
+
+    .lab-instruction {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin: 4px 0 0 0;
+    }
+
+    /* Segmented Tabs (Interactive Controls) */
+    .segmented-tabs {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 4px;
+      background-color: var(--bg-paper);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-sm);
+    }
+
+    .seg-btn {
+      background: transparent;
+      border: none;
+      padding: 8px 16px;
+      min-height: 38px;
+      border-radius: 4px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      white-space: nowrap;
+      transition: background-color 160ms ease, color 160ms ease;
+    }
+
+    .seg-btn[aria-selected="true"],
+    .seg-btn.active {
+      background-color: var(--bg-wood-deep);
+      color: #fffaf0;
+    }
+
+    /* Station 1: Interactive Blueprint */
+    .blueprint-layout {
+      display: grid;
+      grid-template-columns: 1.25fr 0.95fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .blueprint-canvas {
+      position: relative;
+      background-color: #f4ecdc;
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 16px;
+    }
+
+    .hotspot-buttons-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .hotspot-chip-btn {
+      padding: 8px 14px;
+      min-height: 38px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background-color: var(--bg-card);
+      color: var(--bg-wood-deep);
+      font-size: 0.84rem;
+      font-weight: 500;
+      transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
+    }
+
+    .hotspot-chip-btn.active {
+      background-color: var(--brocade-red);
+      border-color: var(--brocade-red);
+      color: #fffaf0;
+    }
+
+    .svg-hotspot {
+      cursor: pointer;
+      transition: transform 180ms ease;
+    }
+
+    .detail-box {
+      background-color: var(--bg-cream);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 22px;
+    }
+
+    .detail-box-kicker {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--brocade-red);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 6px;
+    }
+
+    .detail-box h4 {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      margin: 0 0 10px 0;
+      color: var(--bg-wood-deep);
+    }
+
+    .detail-box p {
+      margin: 0 0 12px 0;
+      font-size: 0.94rem;
+      color: var(--text-main);
+      line-height: 1.7;
+    }
+
+    /* Station 2: Attire Switcher & Motif Inspector */
+    .attire-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.15fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .attire-parts-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .attire-part {
+      padding: 14px 16px;
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-sm);
+      background-color: var(--bg-cream);
+    }
+
+    .attire-part strong {
+      display: block;
+      color: var(--bg-wood-deep);
+      margin-bottom: 4px;
+      font-size: 0.95rem;
+    }
+
+    .attire-part span {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .motif-showcase {
+      margin-top: 24px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    .motif-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .motif-btn {
+      padding: 12px;
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-sm);
+      background-color: var(--bg-cream);
+      text-align: center;
+      transition: border-color 160ms ease, background-color 160ms ease;
+    }
+
+    .motif-btn.active {
+      border-color: var(--brocade-red);
+      background-color: #fdf4f1;
+    }
+
+    /* Station 3: Instruments & Festivals */
+    .instruments-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 18px;
+      margin-bottom: 24px;
+    }
+
+    .instrument-card {
+      background-color: var(--bg-cream);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 160ms ease, transform 160ms ease;
+    }
+
+    .instrument-card.playing {
+      border-color: var(--brocade-red);
+      background-color: #fff6f2;
+    }
+
+    .instrument-media {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      flex-shrink: 0;
+      background-color: var(--bg-paper);
+      overflow: hidden;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .instrument-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .instrument-media.portrait img {
+      object-fit: contain;
+      background-color: #f3ead9;
+    }
+
+    .instrument-card-body {
+      padding: 16px 18px 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      flex: 1;
+    }
+
+    .instrument-type {
+      display: block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--brocade-red);
+      margin-bottom: 4px;
+    }
+
+    .instrument-card h4 {
+      font-family: var(--font-display);
+      font-size: 1.08rem;
+      margin: 0 0 6px 0;
+      color: var(--bg-wood-deep);
+    }
+
+    .instrument-card p {
+      margin: 0;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    .instrument-source {
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1px solid var(--border-hairline);
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    .btn-play-tone {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 8px 14px;
+      min-height: 38px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background-color: var(--bg-card);
+      color: var(--bg-wood-deep);
+      font-size: 0.84rem;
+      font-weight: 600;
+      transition: background-color 150ms ease, color 150ms ease;
+    }
+
+    .btn-play-tone:hover {
+      background-color: var(--brocade-red);
+      border-color: var(--brocade-red);
+      color: #fffaf0;
+    }
+
+    .festival-panel {
+      background-color: var(--bg-cream);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 22px;
+    }
+
+    .festival-layout {
+      display: grid;
+      grid-template-columns: minmax(260px, 0.95fr) 1.25fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .festival-figure {
+      margin: 0;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+    }
+
+    .festival-media {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background-color: var(--bg-paper);
+      overflow: hidden;
+    }
+
+    .festival-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .festival-figcaption {
+      padding: 10px 12px;
+      font-size: 0.78rem;
+      line-height: 1.48;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border-hairline);
+      background-color: var(--bg-card);
+    }
+
+    .festival-figcaption strong {
+      display: block;
+      margin-top: 4px;
+      color: var(--bg-wood-deep);
+      font-weight: 600;
+    }
+
+    /* Station 4: Matriarchy Diagram */
+    .matriarchy-layout {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .matriarchy-svg-wrap {
+      background-color: #f4ecdc;
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 16px;
+    }
+
+    .yang-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .yang-card {
+      padding: 14px;
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-sm);
+      background-color: var(--bg-cream);
+    }
+
+    .yang-card strong {
+      display: block;
+      font-family: var(--font-display);
+      color: var(--bg-wood-deep);
+      margin-bottom: 4px;
+    }
+
+    .yang-card span {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    /* Station 5: Khan Storytelling Theater */
+    .khan-theater {
+      background: radial-gradient(circle at 18% 85%, rgba(181, 124, 28, 0.22), transparent 45%),
+                  linear-gradient(155deg, #27170e 0%, #3a2215 100%);
+      color: #f8efe0;
+      border-radius: var(--radius-lg);
+      padding: 30px;
+      border: 1px solid rgba(217, 164, 65, 0.28);
+    }
+
+    .khan-theater .lab-header {
+      border-bottom-color: rgba(248, 239, 224, 0.16);
+    }
+
+    .khan-theater .lab-header h3 {
+      color: #fff6e6;
+    }
+
+    .khan-theater .lab-instruction {
+      color: rgba(248, 239, 224, 0.78);
+    }
+
+    .khan-theater .segmented-tabs {
+      background-color: rgba(20, 10, 5, 0.55);
+      border-color: rgba(248, 239, 224, 0.18);
+    }
+
+    .khan-theater .seg-btn {
+      color: rgba(248, 239, 224, 0.78);
+    }
+
+    .khan-theater .seg-btn.active {
+      background-color: var(--ochre);
+      color: #1f1109;
+      font-weight: 600;
+    }
+
+    .khan-scroll-stage {
+      background-color: rgba(20, 11, 6, 0.55);
+      border: 1px solid rgba(217, 164, 65, 0.24);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      min-height: 220px;
+      margin-bottom: 18px;
+    }
+
+    .khan-line-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin: 0 0 12px 0;
+      padding: 8px 10px;
+      border-radius: var(--radius-sm);
+      border-left: 2px solid transparent;
+      transition: background-color 180ms ease, border-color 180ms ease;
+    }
+
+    .khan-line-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .khan-line-row.speaking {
+      background-color: rgba(217, 164, 65, 0.14);
+      border-left-color: #ffd97d;
+    }
+
+    .khan-line {
+      font-family: var(--font-verse);
+      font-size: 1.08rem;
+      line-height: 1.8;
+      margin: 0;
+      color: rgba(255, 250, 240, 0.9);
+      opacity: 1;
+      transform: translateY(0);
+      animation: lineReveal 160ms var(--ease-out);
+      flex: 1;
+    }
+
+    .khan-line.current {
+      color: #ffd97d;
+    }
+
+    .khan-line-audio-btn {
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 10px;
+      min-height: 32px;
+      margin-top: 2px;
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(217, 164, 65, 0.34);
+      background-color: rgba(255, 250, 240, 0.06);
+      color: #f8efe0;
+      font-size: 0.76rem;
+      font-weight: 500;
+      transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+    }
+
+    .khan-line-audio-btn:hover {
+      background-color: rgba(217, 164, 65, 0.24);
+      border-color: #ffd97d;
+    }
+
+    .khan-line-audio-btn.is-playing {
+      background-color: var(--ochre);
+      border-color: var(--ochre);
+      color: #1f1109;
+      font-weight: 700;
+    }
+
+    .khan-voice-meta {
+      margin-top: 10px;
+      font-size: 0.8rem;
+      color: rgba(248, 239, 224, 0.72);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    @keyframes lineReveal {
+      from {
+        transform: translateY(4px);
+      }
+      to {
+        transform: translateY(0);
+      }
+    }
+
+    .khan-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .khan-btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .khan-glossary {
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(248, 239, 224, 0.14);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      font-size: 0.84rem;
+    }
+
+    .khan-glossary div strong {
+      display: block;
+      color: var(--ochre-light);
+      margin-bottom: 2px;
+    }
+
+    .khan-glossary div span {
+      color: rgba(248, 239, 224, 0.78);
+    }
+
+    /* Station Bottom Footer Actions */
+    .station-bottom-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-top: 40px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    /* COMPLETION VIEW */
+    .complete-section {
+      padding: 64px 0 84px;
+    }
+
+    .complete-card {
+      max-width: 780px;
+      margin: 0 auto;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 44px 36px;
+      text-align: center;
+      box-shadow: var(--shadow-card);
+    }
+
+    .complete-emblem {
+      width: 80px;
+      height: 80px;
+      margin: 0 auto 20px;
+      border-radius: 50%;
+      background-color: var(--bg-paper);
+      border: 2px solid var(--ochre);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--brocade-red);
+    }
+
+    .complete-checklist {
+      text-align: left;
+      margin: 28px auto;
+      max-width: 560px;
+      padding: 0;
+      list-style: none;
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    .complete-checklist li {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 4px;
+      border-bottom: 1px solid var(--border-hairline);
+      font-size: 0.94rem;
+    }
+
+    .complete-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    /* QUIZ VIEW */
+    .quiz-section {
+      padding: 48px 0 80px;
+    }
+
+    .quiz-shell {
+      max-width: 780px;
+      margin: 0 auto;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .quiz-meta-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 16px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border-hairline);
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .quiz-question-title {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      line-height: 1.38;
+      color: var(--bg-wood-deep);
+      margin: 0 0 22px 0;
+    }
+
+    .quiz-options {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .quiz-option-btn {
+      width: 100%;
+      text-align: left;
+      padding: 15px 18px;
+      min-height: 50px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background-color: var(--bg-cream);
+      color: var(--text-main);
+      font-size: 0.95rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      transition: background-color 160ms ease, border-color 160ms ease, transform 150ms ease;
+    }
+
+    .quiz-option-btn:hover:not(:disabled) {
+      background-color: var(--bg-paper);
+      border-color: var(--bg-wood);
+      transform: translateX(2px);
+    }
+
+    .quiz-option-btn:disabled {
+      cursor: default;
+    }
+
+    .quiz-option-btn.correct {
+      background-color: #edf5ec;
+      border-color: var(--forest-moss);
+      color: #1b3822;
+      font-weight: 600;
+    }
+
+    .quiz-option-btn.wrong {
+      background-color: #fbeeed;
+      border-color: var(--brocade-red);
+      color: #6b1812;
+    }
+
+    .quiz-letter {
+      font-weight: 700;
+      color: var(--brocade-red);
+      flex-shrink: 0;
+    }
+
+    .quiz-feedback {
+      margin-top: 20px;
+      padding: 16px 18px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-hairline);
+      background-color: var(--bg-paper);
+      display: none;
+    }
+
+    .quiz-feedback.show {
+      display: block;
+      animation: viewSettle 160ms var(--ease-out);
+    }
+
+    .quiz-feedback-status {
+      font-weight: 700;
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    .quiz-feedback.is-correct .quiz-feedback-status {
+      color: var(--forest-moss);
+    }
+
+    .quiz-feedback.is-wrong .quiz-feedback-status {
+      color: var(--brocade-red);
+    }
+
+    /* FOOTER */
+    .site-footer {
+      background-color: var(--bg-wood-deep);
+      color: rgba(248, 243, 232, 0.84);
+      padding: 36px 24px;
+      font-size: 0.86rem;
+    }
+
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .footer-brand {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      color: #fffaf0;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .footer-note {
+      margin: 0;
+      color: rgba(248, 243, 232, 0.72);
+      max-width: 58ch;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 980px) {
+      .pillars-grid,
+      .facts-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .about-grid,
+      .station-hero-grid,
+      .blueprint-layout,
+      .attire-grid,
+      .festival-layout,
+      .matriarchy-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .station-cards-rail {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .yang-grid,
+      .khan-glossary {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .header-inner {
+        height: 56px;
+        padding: 0 16px;
+        gap: 12px;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .mobile-menu-btn {
+        display: inline-flex;
+      }
+
+      .btn-sound-text {
+        display: none;
+      }
+
+      .hero-banner {
+        min-height: 520px;
+      }
+
+      .hero-content {
+        padding: 56px 18px;
+      }
+
+      .pin-label-card {
+        display: none;
+      }
+
+      .pin-medallion {
+        width: 44px;
+        height: 44px;
+      }
+
+      .station-cards-rail {
+        grid-template-columns: 1fr;
+      }
+
+      .motif-grid,
+      .yang-grid,
+      .khan-glossary,
+      .instruments-grid,
+      .doc-gallery-grid,
+      .doc-gallery-grid.cols-2 {
+        grid-template-columns: 1fr;
+      }
+
+      .quiz-shell,
+      .interactive-lab,
+      .khan-theater,
+      .complete-card {
+        padding: 20px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="brocade-divider" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <button type="button" class="brand-mark" data-nav="home">Dấu Chân Đại Ngàn</button>
+
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <button type="button" class="nav-link" data-nav="home" aria-current="page">Trang chủ</button>
+        <button type="button" class="nav-link" data-nav="map">Bản đồ</button>
+        <button type="button" class="nav-link" data-nav="about">Giới thiệu</button>
+        <button type="button" class="nav-link" data-nav="quiz">Trò chơi</button>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="soundToggleBtn" class="btn-sound" aria-pressed="false" aria-label="Bật hoặc tắt âm thanh">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path id="soundWave1" d="M15.54 8.46a5 5 0 0 1 0 7.07" style="opacity:0.3"></path>
+            <path id="soundWave2" d="M19.07 4.93a10 10 0 0 1 0 14.14" style="opacity:0.3"></path>
+          </svg>
+          <span class="btn-sound-text" id="soundStatusLabel">Âm thanh: Tắt</span>
+        </button>
+
+        <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Mở menu điều hướng">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileDrawer" class="mobile-drawer" aria-label="Menu di động">
+      <button type="button" class="nav-link" data-nav="home">Trang chủ</button>
+      <button type="button" class="nav-link" data-nav="map">Bản đồ hành trình</button>
+      <button type="button" class="nav-link" data-nav="about">Giới thiệu</button>
+      <button type="button" class="nav-link" data-nav="quiz">Trò chơi kiến thức</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- VIEW 1: HOME -->
+    <section id="view-home" class="view-section active" aria-labelledby="hero-heading">
+      <div class="hero-banner">
+        <div class="hero-bg-wrap">
+          <img
+            src="/src/assets/photos/hero_dray_nur.webp"
+            alt="Ảnh chụp thực tế thác Đray Nur giữa núi rừng đại ngàn Đắk Lắk, Tây Nguyên"
+            class="hero-bg-img"
+            onerror="this.style.display='none'"
+          />
+          <div class="hero-scrim" aria-hidden="true"></div>
+        </div>
+
+        <div class="hero-content">
+          <div class="hero-inner">
+            <p class="hero-kicker hero-stagger d1">Bảo tàng số văn hóa Tây Nguyên · Dân tộc Ê Đê</p>
+            <h1 id="hero-heading" class="hero-title hero-stagger d2">DẤU CHÂN ĐẠI NGÀN</h1>
+            <p class="hero-subtitle hero-stagger d3">
+              Hành trình khám phá đời sống và văn hóa người Ê Đê xưa — từ mái nhà dài bên bến nước, sắc thổ cẩm chàm đỏ đến tiếng chiêng Knah và đêm kể sử thi Khan bên bếp lửa.
+            </p>
+            <div class="hero-actions hero-stagger d4">
+              <button type="button" class="btn-primary" id="startJourneyBtn">
+                <span>Bắt đầu hành trình</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+              <button type="button" class="btn-hero-ghost" id="openAboutBtn">Giới thiệu</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="home-pillars">
+        <div class="container">
+          <div class="pillars-grid">
+            <div class="pillar-item">
+              <div class="pillar-num tabular-nums">01 · Không gian di sản</div>
+              <h2 class="pillar-title">Bản đồ 5 trạm Tây Nguyên</h2>
+              <p class="pillar-text">
+                Theo dấu con đường mòn đại ngàn để dừng chân tại năm không gian đặc trưng: Nhà dài, Thổ cẩm, Cồng chiêng, Mẫu hệ và Sử thi Khan.
+              </p>
+            </div>
+            <div class="pillar-item">
+              <div class="pillar-num tabular-nums">02 · Trải nghiệm tương tác</div>
+              <h2 class="pillar-title">Chạm vào từng lớp văn hóa</h2>
+              <p class="pillar-text">
+                Khám phá cấu trúc kiến trúc nhà dài, đối chiếu trang phục nam nữ, lắng nghe âm sắc nhạc cụ mô phỏng và đọc sử thi bên bếp lửa.
+              </p>
+            </div>
+            <div class="pillar-item">
+              <div class="pillar-num tabular-nums">03 · Ghi dấu kiến thức</div>
+              <h2 class="pillar-title">Lưu tiến trình và thử thách</h2>
+              <p class="pillar-text">
+                Mỗi trạm đã khám phá được lưu tự động trên trình duyệt. Sau hành trình, bạn có thể thử sức với 8 câu hỏi trắc nghiệm văn hóa Ê Đê.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 2: ABOUT -->
+    <section id="view-about" class="view-section" aria-labelledby="about-heading">
+      <div class="container editorial-section">
+        <div class="editorial-header">
+          <p class="section-kicker">Hồ sơ trưng bày · Dân tộc Ê Đê (Anak Ê Đê)</p>
+          <h2 id="about-heading" class="section-title">Giới thiệu hành trình Dấu Chân Đại Ngàn</h2>
+          <p class="section-lead">
+            Một không gian bảo tàng trực tuyến tái hiện những giá trị cốt lõi trong đời sống vật chất và tinh thần của người Ê Đê xưa trên cao nguyên đất đỏ bazan.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="prose-block">
+            <p class="prose-dropcap">
+              Người Ê Đê (tự gọi là <em>Anak Ê Đê</em>) là một trong những dân tộc bản địa sinh sống lâu đời tại vùng Tây Nguyên, tập trung đông nhất ở tỉnh Đắk Lắk và một phần các tỉnh Gia Lai, Khánh Hòa, Phú Yên. Thuộc nhóm ngôn ngữ Malayo-Polynesian (ngữ hệ Nam Đảo), văn hóa Ê Đê mang đậm dấu ấn của chế độ mẫu hệ truyền thống, không gian buôn làng quây quần bên bến nước và đời sống gắn bó mật thiết với rừng đại ngàn.
+            </p>
+            <p>
+              Trong nếp sống xưa, mọi sinh hoạt của cộng đồng đều xoay quanh <strong>Buôn</strong> (làng) và <strong>Sang Mdrŏng</strong> (nhà dài) — nơi nhiều thế hệ theo dòng mẹ cùng chung sống dưới một mái cỏ tranh. Tiếng chiêng đồng, lời văn vần của luật tục <em>Klei Biê</em>, sắc chàm – đỏ trên khung dệt thổ cẩm và những đêm trường nghe nghệ nhân <em>Pô Khan</em> hát kể sử thi Đăm San đã kết tinh thành bản sắc riêng biệt, không trộn lẫn với bất kỳ tộc người nào khác.
+            </p>
+            <p>
+              <strong>Nguồn ảnh tư liệu thực tế:</strong> Toàn bộ hình ảnh văn hóa trên website là <em>ảnh chụp thực tế</em> hiện vật và đời sống người Ê Đê được sưu tầm, đối chiếu từ Bảo tàng Dân tộc học Việt Nam, Bảo tàng Đắk Lắk, Bảo tàng Mỹ thuật Việt Nam, Bảo tàng Phụ nữ Việt Nam, Cổng thông tin điện tử TP. Buôn Ma Thuột, Báo Đắk Lắk, Đài Tiếng nói Việt Nam (VOV.VN) và kho tư liệu mở Wikimedia Commons (kèm nguồn cụ thể dưới mỗi ảnh). Những hạng mục chưa tìm được ảnh chụp xác thực đúng người Ê Đê được giữ trống kèm thông báo rõ ràng.
+            </p>
+            <div style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px;">
+              <button type="button" class="btn-primary" data-nav="map">Mở bản đồ 5 trạm</button>
+              <button type="button" class="btn-secondary" data-nav="quiz">Thử thách kiến thức</button>
+            </div>
+          </div>
+
+          <aside class="curatorial-ledger" aria-label="Thông tin dân tộc học tóm tắt">
+            <h3>Tóm lược dân tộc học</h3>
+            <dl class="ledger-list">
+              <div class="ledger-row">
+                <dt>Tên tự gọi</dt>
+                <dd>Anak Ê Đê (các nhóm: Kpă, Adham, Krung, Mthur, Bih...)</dd>
+              </div>
+              <div class="ledger-row">
+                <dt>Ngữ hệ</dt>
+                <dd>Nam Đảo (Malayo-Polynesian)</dd>
+              </div>
+              <div class="ledger-row">
+                <dt>Địa bàn chính</dt>
+                <dd>Cao nguyên Đắk Lắk và vùng phụ cận Tây Nguyên</dd>
+              </div>
+              <div class="ledger-row">
+                <dt>Cấu trúc xã hội</dt>
+                <dd>Chế độ mẫu hệ, con cái mang họ mẹ, cư trú nhà dài</dd>
+              </div>
+              <div class="ledger-row">
+                <dt>Di sản tiêu biểu</dt>
+                <dd>Nhà dài, Cồng chiêng Knah, Luật tục Klei Biê, Sử thi Khan</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 3: JOURNEY MAP -->
+    <section id="view-map" class="view-section" aria-labelledby="map-heading">
+      <div class="container map-section">
+        <div class="map-top-bar">
+          <div>
+            <p class="section-kicker">Bản đồ khám phá · 5 Trạm văn hóa Ê Đê</p>
+            <h2 id="map-heading" class="section-title" style="margin-bottom: 6px;">Bản Đồ Hành Trình Đại Ngàn</h2>
+            <p class="section-lead">Nhấn vào từng trạm trên con đường mòn buôn làng để mở hồ sơ khám phá tương ứng.</p>
+          </div>
+
+          <div class="progress-panel" aria-live="polite">
+            <div class="progress-meta">
+              <span class="progress-label">Tiến trình khám phá</span>
+              <span class="progress-count tabular-nums" id="mapProgressText">0 / 5 trạm</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" id="mapProgressBar">
+              <div class="progress-fill" id="mapProgressFill"></div>
+            </div>
+            <div class="progress-actions">
+              <span id="mapProgressHint">Khám phá đủ 5 trạm để mở tổng kết</span>
+              <button type="button" class="link-action" id="viewCompleteShortcutBtn" style="display:none;">Xem tổng kết</button>
+              <button type="button" class="link-action" id="resetProgressMapBtn">Đặt lại</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hand-drawn SVG Map + Interactive Station Pins -->
+        <div class="map-board" role="region" aria-label="Bản đồ minh họa hành trình 5 trạm văn hóa Ê Đê">
+          <svg class="map-svg" viewBox="0 0 1100 600" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="skyWash" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#f7efe0" />
+                <stop offset="65%" stop-color="#f1e4cc" />
+                <stop offset="100%" stop-color="#ead9bc" />
+              </linearGradient>
+              <linearGradient id="riverWash" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#7ca0a4" stop-opacity="0.55" />
+                <stop offset="50%" stop-color="#5d8990" stop-opacity="0.7" />
+                <stop offset="100%" stop-color="#7ca0a4" stop-opacity="0.5" />
+              </linearGradient>
+            </defs>
+
+            <!-- Parchment base -->
+            <rect width="1100" height="600" fill="url(#skyWash)" />
+
+            <!-- Hand-drawn double border frame -->
+            <rect x="14" y="14" width="1072" height="572" rx="10" fill="none" stroke="#6c4b34" stroke-width="1.5" stroke-dasharray="6 4" opacity="0.55" />
+            <rect x="20" y="20" width="1060" height="560" rx="8" fill="none" stroke="#8a6345" stroke-width="0.9" opacity="0.4" />
+
+            <!-- Distant Central Highlands Mountains (Chư Yang Sin) -->
+            <path d="M20 190 Q110 85 210 155 T430 120 T680 140 T900 95 T1080 165 L1080 240 L20 240 Z" fill="#dfd0b6" opacity="0.75" />
+            <path d="M20 215 Q160 130 290 185 T540 150 T780 175 T1080 140" fill="none" stroke="#7c5b40" stroke-width="1.6" stroke-linecap="round" opacity="0.55" />
+            <path d="M90 165 Q230 110 380 160 T690 135 T1020 120" fill="none" stroke="#7c5b40" stroke-width="1.1" stroke-dasharray="4 3" opacity="0.4" />
+
+            <!-- Topographic Contour Loops -->
+            <ellipse cx="330" cy="240" rx="145" ry="62" fill="none" stroke="#b3946c" stroke-width="1" stroke-dasharray="5 5" opacity="0.45" />
+            <ellipse cx="780" cy="220" rx="150" ry="66" fill="none" stroke="#b3946c" stroke-width="1" stroke-dasharray="5 5" opacity="0.45" />
+            <ellipse cx="555" cy="405" rx="170" ry="70" fill="none" stroke="#b3946c" stroke-width="1" stroke-dasharray="5 5" opacity="0.45" />
+
+            <!-- Sacred Water Wharf Stream (Bến nước / Kăm êa) -->
+            <path d="M20 515 Q180 475 330 520 T670 500 T1080 535" fill="none" stroke="url(#riverWash)" stroke-width="26" stroke-linecap="round" />
+            <path d="M30 513 Q180 473 330 518 T670 498 T1070 533" fill="none" stroke="#466e75" stroke-width="1.2" stroke-dasharray="10 8" opacity="0.6" />
+            <text x="640" y="545" fill="#3b5a60" font-family="Lora, serif" font-style="italic" font-size="14">Suối nguồn &amp; Bến nước buôn làng (Kăm êa)</text>
+
+            <!-- Hand-drawn Forest Trees Clusters -->
+            <g fill="#5b7349" stroke="#3c4c2f" stroke-width="1.2" opacity="0.82">
+              <path d="M70 290 L82 252 L94 290 Z" /><line x1="82" y1="290" x2="82" y2="302" />
+              <path d="M98 302 L112 260 L126 302 Z" /><line x1="112" y1="302" x2="112" y2="314" />
+              <path d="M235 170 L248 135 L261 170 Z" /><line x1="248" y1="170" x2="248" y2="180" />
+              <path d="M445 270 L458 232 L471 270 Z" /><line x1="458" y1="270" x2="458" y2="282" />
+              <path d="M655 182 L668 144 L681 182 Z" /><line x1="668" y1="182" x2="668" y2="192" />
+              <path d="M925 220 L939 180 L953 220 Z" /><line x1="939" y1="220" x2="939" y2="232" />
+              <path d="M956 238 L968 205 L980 238 Z" /><line x1="968" y1="238" x2="968" y2="248" />
+              <path d="M185 480 L198 442 L211 480 Z" /><line x1="198" y1="480" x2="198" y2="490" />
+            </g>
+
+            <!-- Miniature Hand-drawn Buôn Village & Longhouses -->
+            <g transform="translate(495, 165)" opacity="0.86">
+              <path d="M0 30 L28 6 L56 30 L126 30 L98 6 L28 6" fill="#9a724e" stroke="#472a18" stroke-width="1.4" />
+              <rect x="8" y="30" width="110" height="16" fill="#6f462b" stroke="#472a18" stroke-width="1.2" />
+              <line x1="16" y1="46" x2="16" y2="56" stroke="#472a18" stroke-width="2" />
+              <line x1="46" y1="46" x2="46" y2="56" stroke="#472a18" stroke-width="2" />
+              <line x1="78" y1="46" x2="78" y2="56" stroke="#472a18" stroke-width="2" />
+              <line x1="110" y1="46" x2="110" y2="56" stroke="#472a18" stroke-width="2" />
+              <text x="64" y="72" text-anchor="middle" fill="#4f3320" font-family="Lora, serif" font-style="italic" font-size="13">Buôn làng Ê Đê</text>
+            </g>
+
+            <!-- Winding Dirt Trail connecting all 5 stations -->
+            <path
+              id="trailBgPath"
+              d="M 140 420 C 200 350, 250 230, 345 220 C 445 210, 465 390, 560 390 C 660 390, 685 205, 780 205 C 865 205, 900 325, 955 370"
+              fill="none"
+              stroke="#c9ad82"
+              stroke-width="14"
+              stroke-linecap="round"
+            />
+            <path
+              d="M 140 420 C 200 350, 250 230, 345 220 C 445 210, 465 390, 560 390 C 660 390, 685 205, 780 205 C 865 205, 900 325, 955 370"
+              fill="none"
+              stroke="#6c452a"
+              stroke-width="2.5"
+              stroke-dasharray="9 8"
+              stroke-linecap="round"
+            />
+
+            <!-- Compass Rose (Brocade motif) -->
+            <g transform="translate(995, 90)">
+              <circle cx="0" cy="0" r="34" fill="#f8f2e6" stroke="#6c452a" stroke-width="1.3" />
+              <circle cx="0" cy="0" r="28" fill="none" stroke="#b57c1c" stroke-width="0.9" stroke-dasharray="3 3" />
+              <polygon points="0,-24 5,-5 24,0 5,5 0,24 -5,5 -24,0 -5,-5" fill="#9c2b23" opacity="0.85" />
+              <polygon points="0,-14 3,-3 14,0 3,3 0,14 -3,3 -14,0 -3,-3" fill="#f8f2e6" />
+              <text x="0" y="-39" text-anchor="middle" fill="#3d2416" font-size="11" font-weight="700">B</text>
+              <text x="0" y="48" text-anchor="middle" fill="#3d2416" font-size="11" font-weight="700">N</text>
+            </g>
+
+            <!-- Map Legend Caption -->
+            <g transform="translate(42, 56)">
+              <text x="0" y="0" fill="#3d2416" font-family="Playfair Display, serif" font-size="18" font-weight="700">Cao Nguyên Đắk Lắk — Bản Đồ Minh Họa</text>
+              <text x="0" y="20" fill="#6b4e39" font-family="Be Vietnam Pro, sans-serif" font-size="12">Chú thích: Con đường mòn nối 5 không gian văn hóa Ê Đê xưa</text>
+            </g>
+          </svg>
+
+          <!-- Accessible Positioned Station Buttons -->
+          <div class="map-pins-layer">
+            <button type="button" class="map-station-btn" data-station="1" style="left: 12.7%; top: 70%;" aria-label="Trạm 1: Kiến trúc nhà dài">
+              <span class="pin-medallion">
+                <span class="pin-num tabular-nums">1</span>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 12L12 4l9 8"></path>
+                  <path d="M5 10v8h14v-8"></path>
+                  <line x1="8" y1="18" x2="8" y2="21"></line>
+                  <line x1="16" y1="18" x2="16" y2="21"></line>
+                </svg>
+              </span>
+              <span class="pin-label-card">
+                <span class="pin-label-title">Kiến trúc nhà dài</span>
+                <span class="pin-label-status" data-pin-status="1">Chưa khám phá</span>
+              </span>
+            </button>
+
+            <button type="button" class="map-station-btn" data-station="2" style="left: 31.4%; top: 36.6%;" aria-label="Trạm 2: Trang phục truyền thống">
+              <span class="pin-medallion">
+                <span class="pin-num tabular-nums">2</span>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M8 4l4 3 4-3 4 3-2 4v9H6v-9L4 7l4-3z"></path>
+                  <path d="M9 12l3-2 3 2-3 2-3-2z"></path>
+                </svg>
+              </span>
+              <span class="pin-label-card">
+                <span class="pin-label-title">Trang phục truyền thống</span>
+                <span class="pin-label-status" data-pin-status="2">Chưa khám phá</span>
+              </span>
+            </button>
+
+            <button type="button" class="map-station-btn" data-station="3" style="left: 50.9%; top: 65%;" aria-label="Trạm 3: Âm nhạc và lễ hội">
+              <span class="pin-medallion">
+                <span class="pin-num tabular-nums">3</span>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="8"></circle>
+                  <circle cx="12" cy="12" r="2.5"></circle>
+                  <line x1="4" y1="4" x2="8" y2="8"></line>
+                </svg>
+              </span>
+              <span class="pin-label-card">
+                <span class="pin-label-title">Âm nhạc và lễ hội</span>
+                <span class="pin-label-status" data-pin-status="3">Chưa khám phá</span>
+              </span>
+            </button>
+
+            <button type="button" class="map-station-btn" data-station="4" style="left: 70.9%; top: 34.2%;" aria-label="Trạm 4: Phong tục và tín ngưỡng">
+              <span class="pin-medallion">
+                <span class="pin-num tabular-nums">4</span>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"></path>
+                </svg>
+              </span>
+              <span class="pin-label-card">
+                <span class="pin-label-title">Phong tục và tín ngưỡng</span>
+                <span class="pin-label-status" data-pin-status="4">Chưa khám phá</span>
+              </span>
+            </button>
+
+            <button type="button" class="map-station-btn" data-station="5" style="left: 86.8%; top: 61.6%;" aria-label="Trạm 5: Không gian sử thi và nghệ thuật kể Khan">
+              <span class="pin-medallion">
+                <span class="pin-num tabular-nums">5</span>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3c2 3 4 5.5 4 8.5a4 4 0 1 1-8 0c0-2 1-3.8 2-5.5"></path>
+                  <path d="M6 20h12"></path>
+                </svg>
+              </span>
+              <span class="pin-label-card">
+                <span class="pin-label-title">Sử thi &amp; kể Khan</span>
+                <span class="pin-label-status" data-pin-status="5">Chưa khám phá</span>
+              </span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Station Quick Access Rail (especially helpful on mobile & keyboard) -->
+        <div class="station-cards-rail" id="stationRail" aria-label="Danh sách 5 trạm hành trình"></div>
+      </div>
+    </section>
+
+    <!-- VIEW 4: STATION DETAIL -->
+    <section id="view-station" class="view-section" aria-labelledby="station-heading">
+      <div class="container station-section">
+        <div class="station-nav-bar">
+          <button type="button" class="btn-secondary" id="backToMapBtn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="19" y1="12" x2="5" y2="12"></line>
+              <polyline points="12 19 5 12 12 5"></polyline>
+            </svg>
+            <span>Quay lại bản đồ</span>
+          </button>
+
+          <div class="station-breadcrumb tabular-nums" id="stationBreadcrumb">Trạm 1 / 5</div>
+
+          <button type="button" class="btn-primary" id="nextStationBtn">
+            <span id="nextStationBtnLabel">Trạm tiếp theo</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+        </div>
+
+        <div id="stationDynamicContent"></div>
+
+        <div class="station-bottom-nav">
+          <button type="button" class="btn-secondary" id="bottomBackMapBtn">Quay lại bản đồ</button>
+          <div style="display:flex; flex-wrap:wrap; gap:10px;">
+            <button type="button" class="btn-secondary" id="prevStationBtn">Trạm trước</button>
+            <button type="button" class="btn-primary" id="bottomNextStationBtn">Trạm tiếp theo</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 5: COMPLETION PAGE -->
+    <section id="view-complete" class="view-section" aria-labelledby="complete-heading">
+      <div class="container complete-section">
+        <div class="complete-card">
+          <div class="complete-emblem" aria-hidden="true">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="8" r="6"></circle>
+              <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"></path>
+            </svg>
+          </div>
+          <p class="section-kicker">Hoàn thành hành trình · 5 / 5 Trạm di sản</p>
+          <h2 id="complete-heading" class="section-title">Chúc mừng bạn đã đi trọn Dấu Chân Đại Ngàn</h2>
+          <p class="section-lead" style="margin: 0 auto;">
+            Bạn đã ghé thăm đầy đủ năm không gian văn hóa đặc sắc của người Ê Đê xưa — từ mái nhà dài mẫu hệ, sắc thổ cẩm chàm đỏ, thanh âm cồng chiêng, luật tục buôn làng đến khúc tráng ca Đăm San bên bếp lửa.
+          </p>
+
+          <ul class="complete-checklist" id="completeChecklist"></ul>
+
+          <div class="complete-actions">
+            <button type="button" class="btn-primary" data-nav="quiz">Thử thách trò chơi kiến thức</button>
+            <button type="button" class="btn-secondary" data-nav="map">Xem lại bản đồ</button>
+            <button type="button" class="btn-secondary" id="restartJourneyBtn">Khám phá lại</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 6: KNOWLEDGE QUIZ -->
+    <section id="view-quiz" class="view-section" aria-labelledby="quiz-heading">
+      <div class="container quiz-section">
+        <div class="editorial-header" style="margin: 0 auto 32px; text-align: center;">
+          <p class="section-kicker">Trò chơi kiến thức · 8 câu hỏi trắc nghiệm</p>
+          <h2 id="quiz-heading" class="section-title">Thử Tài Am Hiểu Văn Hóa Ê Đê</h2>
+          <p class="section-lead" style="margin: 0 auto;">
+            Ôn lại những nét văn hóa đặc trưng qua 8 câu hỏi chọn đáp án kèm giải thích chi tiết.
+          </p>
+        </div>
+
+        <div class="quiz-shell" id="quizShell"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand">Dấu Chân Đại Ngàn</div>
+        <p class="footer-note">
+          Không gian giới thiệu văn hóa truyền thống dân tộc Ê Đê (Tây Nguyên). Ảnh chụp tư liệu thực tế được dẫn nguồn từ các bảo tàng tại Việt Nam (Bảo tàng Dân tộc học, Bảo tàng Đắk Lắk, Bảo tàng Mỹ thuật, Bảo tàng Phụ nữ), Cổng thông tin TP. Buôn Ma Thuột, Báo Đắk Lắk, VOV.VN và Wikimedia Commons; bản đồ và sơ đồ kiến trúc giữ nguyên dạng minh họa tương tác.
+        </p>
+      </div>
+      <div style="display:flex; gap:18px; flex-wrap:wrap;">
+        <button type="button" class="link-action" style="color:#f3e1c0;" data-nav="map">Bản đồ 5 trạm</button>
+        <button type="button" class="link-action" style="color:#f3e1c0;" data-nav="about">Giới thiệu</button>
+        <button type="button" class="link-action" style="color:#f3e1c0;" data-nav="quiz">Trò chơi kiến thức</button>
+      </div>
+    </div>
+  </footer>
+  <div class="brocade-divider" aria-hidden="true"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const STORAGE_KEY = 'dau_chan_dai_ngan_state_v1';
+
+      const STATIONS_DATA = [
+        {
+          id: 1,
+          slug: 'nha-dai',
+          title: 'Kiến trúc nhà dài',
+          edeTerm: 'Sang Mdrŏng — Ngôi nhà dài theo dòng mẫu hệ',
+          image: '/src/assets/photos/s1_vme_view3.webp',
+          imageAlt: 'Ảnh chụp thực tế ngôi nhà dài Ê Đê nguyên bản trưng bày tại Bảo tàng Dân tộc học Việt Nam với mái cỏ tranh và hai cầu thang gỗ',
+          caption: 'Ảnh chụp thực tế: Ngôi nhà dài Ê Đê nguyên bản tại Bảo tàng Dân tộc học Việt Nam (Hà Nội) với mái cỏ tranh dốc, sân sàn Adrĭng và đôi cầu thang phía trước. Nguồn: Daderot / Wikimedia Commons (CC0).',
+          paragraphs: [
+            'Nhà dài (Sang Mdrŏng) là biểu tượng kiến trúc tiêu biểu nhất của người Ê Đê. Làm bằng gỗ, tre, nứa và lợp cỏ tranh dày, ngôi nhà dựng trên hệ cột sàn cao khoảng 1 đến 1,2 mét để tránh ẩm thấp và thú dữ. Nhà thường quay về hướng Bắc – Nam, tạo nên sự hài hòa với nắng gió cao nguyên.',
+            'Điểm kỳ thú của nhà dài là chiều dài có thể mở rộng theo thời gian: mỗi khi một người con gái trong gia đình lập gia đình, ngôi nhà lại được nối thêm một gian (Ôk) cho đôi vợ chồng trẻ, khiến có những ngôi nhà dài hàng chục mét, được ví "dài như tiếng chiêng ngân".'
+          ],
+          facts: [
+            {
+              title: 'Hai cầu thang trước hiên',
+              text: 'Trước sân sàn (Adrĭng) có cầu thang cái (Kmeh) chạm khắc hình trăng khuyết và đôi bầu sữa mẹ dành cho phụ nữ và khách quý, bên cạnh là cầu thang đực có nét đẽo giản dị hơn.'
+            },
+            {
+              title: 'Chiếc ghế Kpan độc mộc',
+              text: 'Trong gian khách (Gah) đặt ghế Kpan đẽo liền khối từ một thân cây cổ thụ lớn, dài 10–20 mét, là nơi ngồi của già làng, khách quý và dàn chiêng trong ngày lễ.'
+            },
+            {
+              title: 'Hoa văn chạm khắc gỗ',
+              text: 'Trên cột, xà và cầu thang thường chạm nổi hình thằn lằn, rùa, ngà voi, bầu sữa mẹ và vầng trăng khuyết — gửi gắm ước vọng sinh sôi, bền vững của đại gia đình.'
+            }
+          ]
+        },
+        {
+          id: 2,
+          slug: 'trang-phuc',
+          title: 'Trang phục truyền thống',
+          edeTerm: 'Thổ cẩm Ê Đê — Sắc chàm huyền và dải hoa văn đỏ Ktêh',
+          image: '/src/assets/photos/s2_female.webp',
+          imageAlt: 'Ảnh chụp thực tế trang phục truyền thống phụ nữ Ê Đê tỉnh Đắk Lắk trưng bày tại Bảo tàng Mỹ thuật Việt Nam',
+          caption: 'Ảnh chụp thực tế: Trang phục nữ Ê Đê (tỉnh Đắk Lắk) trưng bày tại Bảo tàng Mỹ thuật Việt Nam, gồm áo chàm đen dệt dải hoa văn đỏ–vàng và váy quấn Miên. Nguồn: Daderot / Wikimedia Commons (CC0).',
+          paragraphs: [
+            'Trang phục cổ truyền của người Ê Đê được dệt thủ công bằng sợi bông trên khung dệt buộc lưng (khung dệt không bàn đạp). Nền vải thường có màu chàm thẫm hoặc đen tuyền nhuộm từ lá cây chàm rừng, tạo phông nền trầm mặc để tôn lên những đường viền hoa văn đỏ rực, vàng đất và trắng ngà.',
+            'Người phụ nữ Ê Đê nổi tiếng khéo tay với kỹ thuật dệt hoa văn trực tiếp vào sớ vải (Ktêh). Trang phục không chỉ che chở thân thể giữa đại ngàn mà còn phản ánh sự đảm đang, gia thế và thẩm mỹ tinh tế của người mặc trong ngày hội buôn làng.'
+          ],
+          facts: [
+            {
+              title: 'Mảng đỏ ngang ngực áo nam',
+              text: 'Dấu hiệu nhận biết đặc sắc nhất của áo lễ nam giới Ê Đê là mảng vải thổ cẩm màu đỏ rực dệt ngang trước ngực (áo có mảng ktêh ngực), tượng trưng cho sức mạnh và lòng dũng cảm.'
+            },
+            {
+              title: 'Váy quấn Miên của nữ giới',
+              text: 'Phụ nữ Ê Đê mặc áo dài tay ôm gọn phần thân trên kết hợp với váy quấn (Miên) dài quá mắt cá chân, viền dải hoa văn ngang ở cạp và gấu váy.'
+            },
+            {
+              title: 'Trang sức đồng và bạc',
+              text: 'Vòng tay đồng (Kông) đeo nhiều lớp cùng chuỗi hạt cườm bạc là phụ kiện gắn bó trong sinh hoạt và nghi lễ trao vòng cầu sức khỏe.'
+            }
+          ]
+        },
+        {
+          id: 3,
+          slug: 'am-nhac-le-hoi',
+          title: 'Âm nhạc và lễ hội',
+          edeTerm: 'Ching Knah, Đinh Năm và mùa lễ hội Yang',
+          image: '/src/assets/photos/s3_dingnam.webp',
+          imageAlt: 'Ảnh chụp thực tế nghệ nhân Ê Đê mặc áo truyền thống bên khèn bầu Đinh Năm và đàn K ny',
+          caption: 'Ảnh chụp thực tế: Nghệ nhân Ê Đê trong trang phục áo chàm mảng đỏ ngang ngực truyền thống bên khèn bầu Đinh Năm (bên phải có đàn K\'ny). Nguồn: Junichi USUI / Wikimedia Commons (CC BY-SA 4.0).',
+          paragraphs: [
+            'Âm nhạc là sợi dây giao cảm giữa người Ê Đê với thần linh (Yang) và cộng đồng buôn làng. Đứng đầu trong đời sống nhạc cụ là dàn chiêng đồng (Ching Knah) gồm nhiều chiếc cồng có núm và chiêng bằng hòa tấu theo lối đa thanh, kết hợp với tiếng trống da trâu H\'gơr vang dội.',
+            'Bên cạnh cồng chiêng, người Ê Đê còn chế tác nhiều nhạc cụ tre nứa tinh xảo như khèn bầu Đinh Năm, bộ ống vỗ Đinh Tút của nữ giới hay đàn ống nứa Đàn Broh, tạo nên thanh âm lúc hùng tráng, lúc tâm tình sâu lắng.'
+          ],
+          facts: [
+            {
+              title: 'Không gian Văn hóa Cồng chiêng',
+              text: 'Âm thanh cồng chiêng vang lên từ lễ thổi tai đặt tên trẻ sơ sinh đến lễ mừng lúa mới, cúng bến nước và lễ tiễn đưa người đã khuất.'
+            },
+            {
+              title: 'Đàn ống nứa & Khèn bầu Đinh Năm',
+              text: 'Đinh Năm làm từ 6 ống nứa gắn vào quả bầu khô trét sáp ong, thường do nam giới thổi để đệm cho các làn điệu hát đối đáp giao duyên.'
+            },
+            {
+              title: 'Ché rượu cần trong lễ hội',
+              text: 'Mọi lễ hội Ê Đê đều khai mở bên những ché rượu cần ủ men lá rừng, nơi già làng khấn tạ ơn Yang trước khi cồng chiêng trỗi nhịp.'
+            }
+          ]
+        },
+        {
+          id: 4,
+          slug: 'phong-tuc-tin-nguong',
+          title: 'Phong tục và tín ngưỡng',
+          edeTerm: 'Chế độ mẫu hệ, Luật tục Klei Biê và tín ngưỡng Yang',
+          image: '/src/assets/photos/s1_longhouse_highland.webp',
+          imageAlt: 'Ảnh chụp thực tế ngôi nhà dài của người Ê Đê trong không gian buôn làng tại Tây Nguyên',
+          caption: 'Ảnh chụp thực tế: Ngôi nhà dài truyền thống của người Ê Đê giữa không gian buôn làng Tây Nguyên — nơi lưu giữ nếp sống mẫu hệ nhiều thế hệ. Nguồn: DXLINH / Wikimedia Commons (CC BY-SA 3.0).',
+          paragraphs: [
+            'Xã hội Ê Đê truyền thống vận hành theo chế độ mẫu hệ chặt chẽ. Con cái sinh ra đều mang họ mẹ (như Niê, Êban, Mlô, Ayun, Ksơr, Bkrông...), người phụ nữ giữ quyền chủ gia đình và đứng tên tài sản. Khi lập gia đình, nhà gái chủ động sang hỏi chồng và người chồng về ở rể bên nhà vợ.',
+            'Trật tự buôn làng được gìn giữ nhờ Luật tục Ê Đê (Klei Biê / Klei Dŭê) — kho tàng văn vần truyền miệng đồ sộ quy định ứng xử từ việc hôn nhân, thừa kế, bảo vệ rừng đầu nguồn, bến nước đến tôn trọng nhân phẩm con người.'
+          ],
+          facts: [
+            {
+              title: 'Con gái út giữ nhà chính',
+              text: 'Theo tập quán, người con gái út (Puă sang) thường ở lại ngôi nhà dài gốc để phụng dưỡng cha mẹ già và kế thừa phần lớn tài sản dòng họ.'
+            },
+            {
+              title: 'Tục "Nối dây" (Chuê nuê)',
+              text: 'Khi vợ hoặc chồng qua đời, hai họ bàn bạc để người còn lại kết hôn với em hoặc chị chưa lập gia đình của người đã mất nhằm giữ trọn nghĩa tình gia tộc.'
+            },
+            {
+              title: 'Tín ngưỡng vạn vật hữu linh',
+              text: 'Người Ê Đê tôn thờ nhiều vị thần (Yang): Yang Hruê (Mặt Trời), Yang Mlan (Mặt Trăng), Yang Êa (Nước), Yang Mdei (Lúa), luôn ứng xử kính cẩn với thiên nhiên.'
+            }
+          ]
+        },
+        {
+          id: 5,
+          slug: 'su-thi-ke-khan',
+          title: 'Không gian sử thi và nghệ thuật kể Khan',
+          edeTerm: 'Klei Khan — Đêm trường tráng ca bên bếp lửa Gah',
+          image: '/src/assets/photos/s1_longhouse_bench.webp',
+          imageAlt: 'Ảnh chụp thực tế bên trong gian khách Gah của nhà dài Ê Đê với chiếc ghế dài Kpan và dàn chiêng treo trên vách nứa',
+          caption: 'Ảnh chụp thực tế: Gian khách Gah và ghế độc mộc Kpan bên vách nứa nhà dài Ê Đê — không gian sinh hoạt cộng đồng nơi nghệ nhân Pô Khan hát kể sử thi cho dân làng lắng nghe. Nguồn: Binh Giang / Wikimedia Commons (Phạm vi công cộng).',
+          paragraphs: [
+            'Khan (Klei Khan) là nghệ thuật hát kể sử thi độc đáo của người Ê Đê, nơi lịch sử, khát vọng anh hùng và trí tuệ dân gian được truyền tụng qua giọng hát kể giàu nhạc điệu. Những bộ sử thi lớn như Đăm San, Đăm Di, Xinh Nhã, Khinh Dú có thể kéo dài qua nhiều đêm liền.',
+            'Đêm kể Khan thường diễn ra trong gian Gah ấm áp ánh lửa. Nghệ nhân (Pô Khan) có thể vừa nằm hoặc ngồi trên ghế dài, nhắm mắt nhập tâm, cất giọng trầm bổng ngân nga lúc khoan thai, lúc dồn dập như tiếng ngựa phi, khiến cả buôn làng say mê lắng nghe đến tận bình minh.'
+          ],
+          facts: [
+            {
+              title: 'Hình tượng anh hùng Đăm San',
+              text: 'Đăm San là chàng tù trưởng hào hiệp, dũng mãnh, dám chống lại tù trưởng Mtao Mxây để giành lại vợ và thậm chí lên đường đi bắt Nữ thần Mặt Trời.'
+            },
+            {
+              title: 'Văn vần giàu hình ảnh đại ngàn',
+              text: 'Ngôn ngữ kể Khan sử dụng lối nói ví von, trùng điệp: "Đùi chàng to bằng cây xà ngang, bắp chân chàng to bằng cây xà dọc, sức chàng ngang sức voi đực".'
+            },
+            {
+              title: 'Truyền lửa ký ức cộng đồng',
+              text: 'Không cần chữ viết cổ xưa, nghệ thuật kể Khan đã lưu giữ trọn vẹn phong tục, chiến trận, tình yêu và lý tưởng sống cao đẹp qua bao thế hệ.'
+            }
+          ]
+        }
+      ];
+
+      const STATION_GALLERIES = {
+        1: [
+          {
+            type: 'photo',
+            tag: 'Toàn cảnh kiến trúc',
+            src: '/src/assets/photos/s1_vme_view1.webp',
+            alt: 'Ảnh chụp thực tế toàn cảnh chiều dài ngôi nhà dài Ê Đê trên hệ cột sàn gỗ tại Bảo tàng Dân tộc học Việt Nam',
+            caption: 'Toàn cảnh ngôi nhà dài Ê Đê với hàng cột gỗ kê đá tảng và mái cỏ tranh kéo dài hàng chục mét theo số gian gia đình.',
+            source: 'Bảo tàng Dân tộc học Việt Nam · Ảnh: Daderot / Wikimedia Commons (CC0)'
+          },
+          {
+            type: 'photo',
+            tag: 'Bên trong nhà dài (Gian Gah)',
+            src: '/src/assets/photos/s1_longhouse_bench.webp',
+            alt: 'Ảnh chụp thực tế bên trong gian Gah nhà dài Ê Đê với ghế Kpan và cồng chiêng treo trên vách nứa',
+            caption: 'Không gian bên trong gian Gah với ghế Kpan độc mộc dài dọc vách nứa đan thưa đón ánh sáng tự nhiên và dàn chiêng treo tường.',
+            source: 'Nhà dài Ê Đê · Ảnh: Binh Giang / Wikimedia Commons (Phạm vi công cộng)'
+          },
+          {
+            type: 'photo',
+            tag: 'Cầu thang cái (Kmeh)',
+            portrait: true,
+            src: '/src/assets/photos/s1_longhouse_stairs.webp',
+            alt: 'Ảnh chụp thực tế cận cảnh cầu thang cái Kmeh của nhà dài Ê Đê chạm khắc vầng trăng khuyết và đôi bầu sữa mẹ',
+            caption: 'Cận cảnh đầu cầu thang cái Kmeh đẽo từ khúc gỗ nguyên khối, chạm nổi vầng trăng khuyết và đôi bầu sữa mẹ biểu trưng cho chế độ mẫu hệ.',
+            source: 'Nhà dài Ê Đê · Ảnh: Binh Giang / Wikimedia Commons (Phạm vi công cộng)'
+          },
+          {
+            type: 'photo',
+            tag: 'Chi tiết xà ngang chạm khắc',
+            src: '/src/assets/photos/s1_girder.webp',
+            alt: 'Ảnh chụp thực tế xà ngang gỗ trong nhà dài Ê Đê chạm khắc hình voi và hoa văn hình học',
+            caption: 'Xà ngang chịu lực bằng gỗ chạm nổi hình con voi Tây Nguyên cùng các mô-típ hình học trên nền phên nứa đan mắt cáo.',
+            source: 'Nhà dài Ê Đê · Ảnh: Binh Giang / Wikimedia Commons (Phạm vi công cộng)'
+          },
+          {
+            type: 'photo',
+            tag: 'Cột gỗ chạm biểu tượng',
+            portrait: true,
+            src: '/src/assets/photos/s1_longhouse_int.webp',
+            alt: 'Ảnh chụp thực tế cột gỗ chạm khắc rùa, thằn lằn, ché rượu và bầu sữa mẹ bên trong nhà dài Ê Đê',
+            caption: 'Thân cột gỗ bên trong nhà dài chạm khắc hình rùa, thằn lằn, ché rượu và đôi bầu sữa mẹ cạnh những chiếc nong nia mây tre.',
+            source: 'Nhà dài Ê Đê · Ảnh: Philip Heede / Wikimedia Commons (CC BY-SA 2.0)'
+          }
+        ],
+        2: [
+          {
+            type: 'photo',
+            tag: 'Người Ê Đê trong trang phục',
+            portrait: true,
+            src: '/src/assets/photos/s4_child.webp',
+            alt: 'Ảnh chụp thực tế hai em nhỏ người Ê Đê mặc trang phục truyền thống tại Tây Nguyên',
+            caption: 'Hai em nhỏ người Ê Đê mặc trang phục truyền thống áo chàm viền hoa văn thổ cẩm kết hợp váy Miên và trang phục lễ hội.',
+            source: 'Đắk Lắk · Ảnh: DXLINH / Wikimedia Commons (CC BY-SA 3.0)'
+          },
+          {
+            type: 'photo',
+            tag: 'Trang phục nam Ê Đê',
+            portrait: true,
+            src: '/src/assets/photos/s2_male_vme.webp',
+            alt: 'Ảnh chụp thực tế trang phục nam giới Ê Đê với mảng đỏ ngang ngực và khố Kpin tại Bảo tàng Dân tộc học Việt Nam',
+            caption: 'Áo lễ nam giới Ê Đê nền chàm đen nổi bật với mảng dệt đỏ ngang ngực, hàng khuy đồng và chiếc khố Kpin có dải tua rua.',
+            source: 'Bảo tàng Dân tộc học Việt Nam · Ảnh: Daderot / Wikimedia Commons (CC0)'
+          },
+          {
+            type: 'photo',
+            tag: 'Tư liệu lịch sử 1933',
+            src: '/src/assets/photos/s2_people_1933.webp',
+            alt: 'Ảnh tư liệu năm 1933 chụp người Ê Đê tại Ban Mê Thuột trong trang phục chàm truyền thống',
+            caption: 'Tư liệu lưu trữ năm 1933 chụp người Ê Đê tại Ban Mê Thuột trong y phục chàm dệt sọc cổ truyền và khăn quấn đầu.',
+            source: 'Ban Mê Thuột (1933) · Ảnh: Le Grauclaude / Wikimedia Commons (Phạm vi công cộng)'
+          },
+          {
+            type: 'photo',
+            tag: 'Cận cảnh hoa văn thổ cẩm',
+            src: '/src/assets/photos/s2_brocade.webp',
+            alt: 'Ảnh chụp thực tế cận cảnh nền vải dệt chàm và sọc hoa văn thổ cẩm của người Ê Đê',
+            caption: 'Cận cảnh cấu trúc sợi bông nhuộm chàm đen điểm các đường dệt ngang màu đỏ, vàng, xanh đặc trưng trên khung dệt Ê Đê.',
+            source: 'Đắk Lắk · Ảnh: DXLINH / Wikimedia Commons (CC BY-SA 3.0)'
+          },
+          {
+            type: 'photo',
+            tag: 'Trang sức bạc cổ truyền',
+            src: '/src/assets/photos/s2_bracelets.webp',
+            alt: 'Ảnh chụp thực tế ba chiếc vòng tay bạc chạm khắc của người Ê Đê tỉnh Đắk Lắk năm 1967 tại Bảo tàng Phụ nữ Việt Nam',
+            caption: 'Bộ vòng tay bạc chạm khắc hoa văn răng cưa của người Ê Đê (tỉnh Đắk Lắk, tư liệu năm 1967), dùng trong nghi lễ cầu sức khỏe.',
+            source: 'Bảo tàng Phụ nữ Việt Nam · Ảnh: Daderot / Wikimedia Commons (CC0)'
+          }
+        ],
+        3: [
+          {
+            type: 'photo',
+            tag: 'Nhạc cụ dây: Đàn Broh',
+            portrait: true,
+            src: '/src/assets/photos/s3_bro.webp',
+            alt: 'Ảnh chụp thực tế cây đàn ống nứa Đàn Broh của người Ê Đê với hộp cộng hưởng vỏ bầu khô',
+            caption: 'Đàn ống nứa Broh của người Ê Đê làm từ ống tre nứa gắn phím đàn và nửa quả bầu khô làm hộp cộng hưởng.',
+            source: 'Nhạc cụ Ê Đê · Ảnh: DXLINH / Wikimedia Commons (CC BY-SA 3.0)'
+          },
+          {
+            type: 'photo',
+            tag: 'Nhạc cụ gõ tre: Ching kram',
+            portrait: true,
+            src: '/src/assets/photos/s3_chinhcram.webp',
+            alt: 'Ảnh chụp thực tế bộ ống tre gõ Ching kram của người Ê Đê cùng dùi gõ',
+            caption: 'Nhạc cụ tre nứa Ching kram (chiêng tre) cùng dùi gõ quấn dây, dùng tạo tiết tấu mô phỏng âm hưởng chiêng đồng.',
+            source: 'Nhạc cụ Ê Đê · Ảnh: DXLINH / Wikimedia Commons (CC BY-SA 3.0)'
+          },
+          {
+            type: 'photo',
+            tag: 'Không gian nhạc cụ trong Gah',
+            portrait: true,
+            src: '/src/assets/photos/s1_col_inst.webp',
+            alt: 'Ảnh chụp thực tế khèn bầu Đinh Năm và các vật dụng truyền thống treo bên cột nhà dài Ê Đê',
+            caption: 'Khèn bầu Đinh Năm treo bên cột gỗ chạm đầu trâu trong không gian gian Gah nhà dài Ê Đê.',
+            source: 'Nhà dài Ê Đê · Ảnh: Binh Giang / Wikimedia Commons (Phạm vi công cộng)'
+          },
+          {
+            type: 'photo',
+            tag: 'Ché rượu cần lễ hội',
+            src: '/src/assets/photos/s4_ruoucan.webp',
+            alt: 'Ảnh chụp thực tế dãy ché rượu cần truyền thống đặt dọc vách bên trong nhà dài Ê Đê',
+            caption: 'Hàng ché rượu cần men lá đặt dọc vách nhà dài — lễ vật không thể thiếu trong các nghi thức cúng Yang và lễ hội cộng đồng.',
+            source: 'Nhà dài Ê Đê · Ảnh: Binh Giang / Wikimedia Commons (Phạm vi công cộng)'
+          },
+          {
+            type: 'photo',
+            tag: 'Biểu diễn cồng chiêng Čing K\'nah',
+            src: '/src/assets/photos/inst_chieng_knah.webp',
+            alt: 'Ảnh chụp thực tế các nghệ nhân Ê Đê ngồi trên ghế dài trong nhà dài gỗ diễn tấu dàn chiêng Čing K\'nah',
+            caption: 'Các nghệ nhân Ê Đê diễn tấu dàn chiêng bằng Čing K\'nah trong không gian nhà dài truyền thống tại Đắk Lắk.',
+            source: 'Nguồn: Báo Đắk Lắk điện tử ("Čing K\'nah – bộ chiêng của người Êđê")'
+          }
+        ],
+        4: [
+          {
+            type: 'photo',
+            tag: 'Đời sống buôn làng',
+            src: '/src/assets/photos/s1_longhouse_highland.webp',
+            alt: 'Ảnh chụp thực tế ngôi nhà dài trong khu dân cư buôn làng Ê Đê tại Tây Nguyên',
+            caption: 'Không gian sinh hoạt thường nhật quanh ngôi nhà dài truyền thống của gia đình Ê Đê tại buôn làng Tây Nguyên.',
+            source: 'Tây Nguyên · Ảnh: DXLINH / Wikimedia Commons (CC BY-SA 3.0)'
+          },
+          {
+            type: 'photo',
+            tag: 'Vật dụng lao động buôn làng',
+            src: '/src/assets/photos/s4_papoose.webp',
+            alt: 'Ảnh chụp thực tế chiếc gùi mây tre đan thủ công của người Ê Đê tại Đắk Lắk',
+            caption: 'Chiếc gùi đan nan mây tre có quai đeo trán — vật dụng gắn liền với nhịp sống lên nương rẫy và lấy nước bến suối.',
+            source: 'Đắk Lắk · Ảnh: DXLINH / Wikimedia Commons (CC BY-SA 3.0)'
+          },
+          {
+            type: 'photo',
+            tag: 'Sinh hoạt cộng đồng & lễ vật',
+            src: '/src/assets/photos/s3_offerings.webp',
+            alt: 'Ảnh tư liệu năm 1933 chụp cộng đồng người Ê Đê quây quần bên ché rượu cần và lễ vật',
+            caption: 'Ảnh tư liệu năm 1933 ghi lại buổi tụ họp cộng đồng buôn làng Ê Đê bên ché rượu cần và lễ vật cúng tế truyền thống.',
+            source: 'Đắk Lắk (1933) · Ảnh: Le Grauclaude / Wikimedia Commons (Phạm vi công cộng)'
+          },
+          {
+            type: 'photo',
+            tag: 'Không gian tiếp khách gia đình',
+            src: '/src/assets/photos/s4_family_tray.webp',
+            alt: 'Ảnh chụp thực tế mâm mây tre đan và các ống tre dùng trong nghi thức uống rượu của người Ê Đê tại Bảo tàng Dân tộc học Việt Nam',
+            caption: 'Mâm đan mây tre và bộ ống nứa đựng rượu mời khách trong nếp sinh hoạt gia đình Ê Đê tại Bảo tàng Dân tộc học Việt Nam.',
+            source: 'Bảo tàng Dân tộc học Việt Nam · Ảnh: Daderot / Wikimedia Commons (CC0)'
+          }
+        ],
+        5: [
+          {
+            type: 'photo',
+            tag: 'Không gian diễn xướng cộng đồng',
+            src: '/src/assets/photos/s1_longhouse_bench.webp',
+            alt: 'Ảnh chụp thực tế gian khách Gah và ghế dài Kpan trong nhà dài Ê Đê',
+            caption: 'Gian Gah rộng mở cùng chiếc ghế Kpan dọc vách nứa — nơi cả buôn làng quây quần trong những đêm trường sinh hoạt văn hóa và nghe kể Khan.',
+            source: 'Nhà dài Ê Đê · Ảnh: Binh Giang / Wikimedia Commons (Phạm vi công cộng)'
+          },
+          {
+            type: 'photo',
+            tag: 'Bối cảnh tiếp đãi đêm hội',
+            src: '/src/assets/photos/s4_ruoucan.webp',
+            alt: 'Ảnh chụp thực tế hàng ché rượu cần đặt dọc vách nhà dài Ê Đê',
+            caption: 'Dãy ché rượu cần trong nhà dài, thường hiện diện trong những buổi tụ họp cộng đồng kéo dài từ chập tối đến sáng.',
+            source: 'Nhà dài Ê Đê · Ảnh: Binh Giang / Wikimedia Commons (Phạm vi công cộng)'
+          },
+          {
+            type: 'notice',
+            tag: 'Chân dung nghệ nhân Pô Khan',
+            title: 'Chưa có ảnh chụp xác thực người kể Khan Ê Đê',
+            reason: 'Chưa tìm thấy ảnh chụp thực tế có nguồn dẫn và giấy phép mở phù hợp ghi lại hình ảnh nghệ nhân Ê Đê (Pô Khan) đang hát kể sử thi. Khung này được giữ trống kèm thông báo thay cho ảnh AI hoặc ảnh không rõ tộc người.'
+          },
+          {
+            type: 'notice',
+            tag: 'Cộng đồng lắng nghe kể Khan',
+            title: 'Chưa có ảnh chụp xác thực cảnh dân làng quây quần nghe kể Khan',
+            reason: 'Kho tư liệu mở hiện chưa có ảnh chụp thực tế xác thực cảnh buôn làng Ê Đê quây quần bên bếp lửa đêm nghe hát kể sử thi Khan. Mời bạn trải nghiệm trích đoạn Đăm San bằng chữ ở khung tương tác phía dưới.'
+          }
+        ]
+      };
+
+      const LONGHOUSE_HOTSPOTS = [
+        {
+          id: 'cau-thang-cai',
+          name: 'Cầu thang cái (Kmeh)',
+          role: 'Biểu tượng mẫu hệ ở đầu hiên',
+          desc: 'Đẽo từ một khúc gỗ lớn nguyên khối, đầu cầu thang tạc hình vầng trăng khuyết và đôi bầu sữa mẹ. Phụ nữ trong nhà và khách quý thường bước lên ngôi nhà qua lối cầu thang này.'
+        },
+        {
+          id: 'cau-thang-duc',
+          name: 'Cầu thang đực',
+          role: 'Lối lên dành cho nam giới',
+          desc: 'Đặt song song hoặc ở phía bên kia sân sàn, đẽo bậc đơn giản không tạc bầu sữa mẹ, dành cho đàn ông trong buôn làng và các chàng rể.'
+        },
+        {
+          id: 'san-san',
+          name: 'Sân sàn (Adrĭng)',
+          role: 'Hiên rộng đón nắng và tiếp đón',
+          desc: 'Khoảng sân gỗ thoáng đãng nối liền cầu thang vào cửa chính, nơi gia đình phơi lúa, giã gạo, trò chuyện vào buổi chiều và chuẩn bị lễ vật trước khi vào nhà.'
+        },
+        {
+          id: 'gian-gah',
+          name: 'Gian Gah (Phòng khách chung)',
+          role: 'Trái tim sinh hoạt cộng đồng',
+          desc: 'Chiếm nửa đầu ngôi nhà dài, gồm bếp lửa khách, ché rượu cần, bộ cồng chiêng, trống H\'gơr và ghế Kpan. Đây cũng là nơi tổ chức cúng Yang và kể sử thi Khan.'
+        },
+        {
+          id: 'ghe-kpan',
+          name: 'Ghế dài Kpan',
+          role: 'Kiệt tác mộc độc bản của gia tộc',
+          desc: 'Đẽo liền từ một thân cây gỗ quý dài 10–20m đặt dọc vách phía Tây gian Gah. Chỉ những gia đình giàu có, uy tín mới đủ sức tổ chức lễ rước gỗ làm ghế Kpan.'
+        },
+        {
+          id: 'gian-ok',
+          name: 'Gian Ôk & Bếp lửa riêng',
+          role: 'Không gian các gia đình nhỏ theo dòng mẹ',
+          desc: 'Phần nửa sau ngôi nhà chia thành các buồng nhỏ nối tiếp nhau; mỗi cặp vợ chồng con gái có một gian riêng và một bếp lửa riêng biệt.'
+        }
+      ];
+
+      const ATTIRE_DATA = {
+        female: {
+          label: 'Trang phục Nữ Ê Đê',
+          image: '/src/assets/photos/s2_female.webp',
+          imageAlt: 'Ảnh chụp thực tế trang phục truyền thống phụ nữ Ê Đê tỉnh Đắk Lắk trưng bày tại Bảo tàng Mỹ thuật Việt Nam',
+          caption: 'Ảnh chụp thực tế: Trang phục phụ nữ Ê Đê (tỉnh Đắk Lắk) trưng bày tại Bảo tàng Mỹ thuật Việt Nam — Daderot / Wikimedia Commons (CC0).',
+          parts: [
+            { title: 'Áo chàm dệt hoa văn', desc: 'Áo dài tay hoặc cộc tay chui đầu, ôm gọn phần thân, dệt viền thổ cẩm đỏ – vàng – trắng ở cổ, vai và gấu tay.' },
+            { title: 'Váy quấn (Miên)', desc: 'Tấm vải chàm dài quấn quanh thắt lưng phủ quá mắt cá chân, có dải hoa văn hình học chạy ngang cạp và chân váy.' },
+            { title: 'Trang sức truyền thống', desc: 'Chuỗi hạt cườm bạc đeo cổ, nhiều vòng đồng (Kông) xếp lớp nơi cổ tay cùng khăn quấn đầu đồng bộ.' }
+          ]
+        },
+        male: {
+          label: 'Trang phục Nam Ê Đê',
+          image: '/src/assets/photos/s2_male_vme.webp',
+          imageAlt: 'Ảnh chụp thực tế trang phục truyền thống nam giới Ê Đê với mảng thổ cẩm đỏ ngang ngực và khố Kpin tại Bảo tàng Dân tộc học Việt Nam',
+          caption: 'Ảnh chụp thực tế: Trang phục nam giới Ê Đê với mảng dệt đỏ rực ngang ngực, hàng khuy đồng và khố Kpin trưng bày tại Bảo tàng Dân tộc học Việt Nam — Daderot / Wikimedia Commons (CC0).',
+          parts: [
+            { title: 'Áo có mảng đỏ ngang ngực', desc: 'Áo dài tay nền chàm đen xẻ tà hai bên hông, điểm nhấn là dải hoa văn đỏ rực dệt ngang ngực mang nét riêng biệt của nam giới Ê Đê.' },
+            { title: 'Khố truyền thống (Kpin)', desc: 'Dải vải hẹp dài quấn gọn quanh hông, buông hai vạt trước sau có dệt hoa văn hình thoi và tua rua trang trí.' },
+            { title: 'Khăn quấn đầu', desc: 'Khăn vải chàm viền chỉ đỏ quấn gọn quanh trán, tôn lên dáng vẻ khỏe khoắn trong lễ hội và lao động.' }
+          ]
+        }
+      };
+
+      const BROCADE_MOTIFS = [
+        {
+          id: 'tram',
+          name: 'Hoa văn quả trám (Ktêh)',
+          meaning: 'Biểu trưng cho mắt dứa, hạt giống và sự kết nối cộng đồng bền chặt trên khung dệt buộc lưng.',
+          svg: '<svg width="72" height="44" viewBox="0 0 72 44" aria-hidden="true"><rect width="72" height="44" rx="4" fill="#23160f"/><polygon points="18,6 32,22 18,38 4,22" fill="none" stroke="#c93b2b" stroke-width="2.5"/><polygon points="18,13 25,22 18,31 11,22" fill="#d9a441"/><polygon points="54,6 68,22 54,38 40,22" fill="none" stroke="#c93b2b" stroke-width="2.5"/><polygon points="54,13 61,22 54,31 47,22" fill="#f8f3e8"/></svg>'
+        },
+        {
+          id: 'rang-cua',
+          name: 'Đường răng cưa & sóng núi',
+          meaning: 'Gợi hình ảnh dãy núi trùng điệp Tây Nguyên và dòng suối chảy quanh buôn làng.',
+          svg: '<svg width="72" height="44" viewBox="0 0 72 44" aria-hidden="true"><rect width="72" height="44" rx="4" fill="#23160f"/><polyline points="4,30 15,12 26,30 37,12 48,30 59,12 68,28" fill="none" stroke="#d9a441" stroke-width="2.5"/><polyline points="4,36 15,20 26,36 37,20 48,36 59,20 68,34" fill="none" stroke="#c93b2b" stroke-width="2"/></svg>'
+        },
+        {
+          id: 'cham-tu-nhien',
+          name: 'Nhuộm chàm & vỏ cây rừng',
+          meaning: 'Sợi bông được ngâm ủ nhiều ngày với lá chàm rừng để lên sắc đen ánh tím, phối sợi nhuộm đỏ từ rễ cây.',
+          svg: '<svg width="72" height="44" viewBox="0 0 72 44" aria-hidden="true"><rect width="72" height="44" rx="4" fill="#1e2230"/><rect x="8" y="8" width="16" height="28" fill="#181c28" stroke="#f8f3e8" stroke-width="1"/><rect x="28" y="8" width="16" height="28" fill="#9c2b23" stroke="#f8f3e8" stroke-width="1"/><rect x="48" y="8" width="16" height="28" fill="#c28b2c" stroke="#f8f3e8" stroke-width="1"/></svg>'
+        }
+      ];
+
+      const INSTRUMENTS_DATA = [
+        {
+          id: 'gong',
+          name: 'Dàn Chiêng Knah',
+          type: 'Bộ gõ đồng truyền thống',
+          desc: 'Gồm cồng có núm và chiêng bằng hòa tấu tập thể, giữ nhịp thiêng trong mọi lễ cúng Yang và ngày hội lớn.',
+          tone: 'gong',
+          image: '/src/assets/photos/inst_chieng_knah.webp',
+          imageAlt: 'Ảnh chụp thực tế các nghệ nhân Ê Đê diễn tấu dàn chiêng Knah trong nhà dài',
+          portrait: false,
+          source: 'Nguồn ảnh: Báo Đắk Lắk điện tử ("Čing K\'nah – bộ chiêng của người Êđê")'
+        },
+        {
+          id: 'dinh-nam',
+          name: 'Khèn bầu Đinh Năm',
+          type: 'Nhạc cụ hơi 6 ống nứa',
+          desc: 'Sáu ống nứa cắm xuyên qua vỏ bầu khô gắn sáp ong rừng, phát ra thanh âm trầm ấm sâu lắng như lời tự sự.',
+          tone: 'dinhNam',
+          image: '/src/assets/photos/inst_dingnam.webp',
+          imageAlt: 'Ảnh chụp thực tế khèn bầu Đinh Năm với sáu ống nứa xuyên qua quả bầu khô treo trong nhà dài Ê Đê',
+          portrait: true,
+          source: 'Nguồn ảnh: Binh Giang / Wikimedia Commons (Phạm vi công cộng)'
+        },
+        {
+          id: 'hgor',
+          name: 'Trống H\'gơr',
+          type: 'Trống đại hai mặt da trâu',
+          desc: 'Thân trống đục rỗng từ một khúc gỗ lớn, bịt hai mặt da trâu và gắn chùm lục lạc đồng, giữ nhịp chủ đạo dẫn dắt dàn cồng chiêng.',
+          tone: 'drum',
+          image: '/src/assets/photos/inst_hgor.webp',
+          imageAlt: 'Ảnh chụp thực tế trống H\'gơr truyền thống của người Ê Đê trưng bày tại Bảo tàng Đắk Lắk',
+          portrait: true,
+          source: 'Nguồn ảnh: Bảo tàng Đắk Lắk ("Trống H\'gơr (Trống cái) của người Êđê")'
+        },
+        {
+          id: 'dinh-tut',
+          name: 'Ống vỗ Đinh Tút (Đĭng Tŭt)',
+          type: 'Bộ 6 ống tre nữ diễn tấu',
+          desc: 'Sáu ống nứa dài ngắn khác nhau được phụ nữ Ê Đê diễn tấu theo lối thổi hoặc vỗ ống, tạo hòa âm rộn ràng vui tươi.',
+          tone: 'dinhTut',
+          image: '/src/assets/photos/inst_dinhtut.webp',
+          imageAlt: 'Ảnh chụp thực tế năm phụ nữ Ê Đê mặc trang phục truyền thống diễn tấu bộ ống nứa Đĭng Tŭt',
+          portrait: false,
+          source: 'Nguồn ảnh: Đài Tiếng nói Việt Nam — VOV.VN ("Đĭng Tŭt, lời tâm tình từ ngàn đời của người Êđê")'
+        },
+        {
+          id: 'broh',
+          name: 'Đàn ống nứa Broh',
+          type: 'Nhạc cụ dây gảy',
+          desc: 'Làm từ ống tre kết hợp nửa vỏ quả bầu khô làm hộp cộng hưởng, âm thanh thanh mảnh, vang vọng đêm khuya.',
+          tone: 'broh',
+          image: '/src/assets/photos/s3_bro.webp',
+          imageAlt: 'Ảnh chụp thực tế cây đàn ống nứa Broh của người Ê Đê với hộp cộng hưởng vỏ bầu khô',
+          portrait: true,
+          source: 'Nguồn ảnh: DXLINH / Wikimedia Commons (CC BY-SA 3.0)'
+        }
+      ];
+
+      const FESTIVALS_DATA = {
+        benNuoc: {
+          title: 'Lễ Cúng Bến Nước (Kăm êa)',
+          timing: 'Thường diễn ra vào mùa khô sau khi thu hoạch mùa màng',
+          desc: 'Nghi lễ quan trọng bậc nhất của buôn làng Ê Đê nhằm tạ ơn thần Nước (Yang Êa) đã ban nguồn nước mát lành quanh năm, đồng thời nhắc nhở dân làng dọn dẹp, gìn giữ nguồn nước sạch và rừng đầu nguồn.',
+          image: '/src/assets/photos/fest_bennuoc.webp',
+          imageAlt: 'Ảnh chụp thực tế đoàn người Ê Đê trong trang phục truyền thống đeo gùi và vác ống tre đi lấy nước trong Lễ cúng bến nước',
+          caption: 'Phụ nữ Ê Đê đeo gùi và thanh niên vác ống lồ ô trên đường về bến nước trong nghi lễ Kăm êa.',
+          source: 'Nguồn ảnh: Bảo tàng Đắk Lắk ("Lễ cúng bến nước của người Êđê")'
+        },
+        luaMoi: {
+          title: 'Lễ Mừng Lúa Mới (Hma)',
+          timing: 'Sau vụ gặt lúa rẫy trên nương',
+          desc: 'Gia đình và buôn làng bày lễ vật cùng ché rượu cần để tạ ơn thần Lúa (Yang Mdei), rước hồn lúa về kho với ước mong thóc đầy bồ, cuộc sống no đủ quanh năm.',
+          image: '/src/assets/photos/fest_luamoi.webp',
+          imageAlt: 'Ảnh chụp thực tế cộng đồng người Ê Đê thực hiện nghi thức bên ché rượu cần ngoài nương rẫy trong Lễ mừng lúa mới',
+          caption: 'Nghi lễ mời rượu cần tạ ơn Yang bên nương rẫy của đồng bào Ê Đê trong mùa mừng lúa mới.',
+          source: 'Nguồn ảnh: Báo Đắk Lắk điện tử ("Mừng lúa mới với người Êđê")'
+        },
+        sucKhoe: {
+          title: 'Lễ Cúng Sức Khỏe & Kết Nghĩa',
+          timing: 'Tổ chức khi mừng thọ, bình an hoặc kết giao anh em',
+          desc: 'Thầy cúng và người thân đeo vòng đồng (Kông) vào cổ tay người được chúc phúc bên tiếng chiêng ngân, biểu thị sự gắn kết bền chặt và sự che chở của gia đình, buôn làng.',
+          image: '/src/assets/photos/fest_suckhoe.webp',
+          imageAlt: 'Ảnh chụp thực tế nghi thức trao vòng đồng Kông cầu chúc sức khỏe cho người cao tuổi Ê Đê trong nhà dài',
+          caption: 'Nghi thức trao vòng đồng (Kông) bên cần rượu cần chúc phúc cho người được cúng sức khỏe.',
+          source: 'Nguồn ảnh: Cổng thông tin điện tử TP. Buôn Ma Thuột ("Lễ \'Chúc sức khỏe\', nét đẹp văn hóa độc đáo của người Ê Đê")'
+        }
+      };
+
+      const MATRIARCHY_NODES = [
+        {
+          id: 'ho-me',
+          title: 'Họ mẹ (Juê)',
+          subtitle: 'Gốc rễ huyết thống',
+          desc: 'Mọi đứa trẻ Ê Đê sinh ra đều mang họ mẹ (như Niê, Êban, Mlô, Ayun, Ksơr, Bkrông...). Dòng họ bên mẹ là trung tâm tổ chức nhà dài và nghi lễ dòng tộc.'
+        },
+        {
+          id: 'con-gai-ut',
+          title: 'Con gái út (Puă sang)',
+          subtitle: 'Người giữ mái nhà dài',
+          desc: 'Các chị gái lớn khi lập gia đình có thể nối thêm gian hoặc tách hộ, còn người con gái út ở lại gian chính để phụng dưỡng cha mẹ già và kế thừa nhà dài cùng chiêng ché quý.'
+        },
+        {
+          id: 'bat-chong',
+          title: 'Lễ hỏi & Ở rể',
+          subtitle: 'Nhà gái chủ động hôn nhân',
+          desc: 'Theo tập quán mẫu hệ, nhà gái chủ động sắm lễ sang hỏi cưới chàng trai. Sau lễ cưới, người chồng chuyển về sinh sống và lao động tại nhà dài bên vợ.'
+        },
+        {
+          id: 'noi-day',
+          title: 'Tục "Nối dây" (Chuê nuê)',
+          subtitle: 'Giữ vẹn nghĩa tình gia tộc',
+          desc: 'Khi một người vợ hoặc chồng qua đời, hai bên gia đình bàn bạc để người còn lại kết hôn với em hoặc chị chưa lập gia đình của người đã mất, nhằm bảo toàn mái ấm và tài sản chung.'
+        },
+        {
+          id: 'luat-tuc',
+          title: 'Luật tục Klei Biê / Klei Dŭê',
+          subtitle: 'Công lý bằng văn vần cổ',
+          desc: 'Hệ thống luật tục truyền miệng giàu nhịp điệu vần vè do già làng (Pô Phă Kđi) phân xử công minh mọi tranh chấp, đề cao bảo vệ rừng, nguồn nước và danh dự con người.'
+        }
+      ];
+
+      const KHAN_CHAPTERS = [
+        {
+          id: 'dam-par-kvay',
+          title: 'Khúc 1: Đến nhà Đăm Par Kvây & lời can ngăn',
+          lines: [
+            'Đăm San ghé nhà tù trưởng Đăm Par Kvây, cùng bạn hiền trải chiếu trắng bên ché rượu cần ngỏ ý đi tìm bắt Nữ thần Mặt Trời.',
+            'Đăm Par Kvây vội can ngăn: đường lên nhà Trời nước lắm đỉa, rừng lắm vắt, chông lớn chông nhỏ giăng kín khắp lối đi.',
+            'Ven rừng còn chất đầy xương người đi trước, trong rừng còn ngập xương trâu bò; khắp thế gian chưa một ai đặt chân tới được.',
+            'Nghe vậy, Đăm San vẫn kiêu hãnh đáp: ta đi không phải vì sợ hiểm nguy, đã quyết lòng thì dẫu chông gai cũng chẳng quay đầu.'
+          ],
+          audio: [
+            '/src/assets/audio/khan_0_0.mp3',
+            '/src/assets/audio/khan_0_1.mp3',
+            '/src/assets/audio/khan_0_2.mp3',
+            '/src/assets/audio/khan_0_3.mp3'
+          ]
+        },
+        {
+          id: 'nu-than-mat-troi',
+          title: 'Khúc 2: Trước ngôi nhà Nữ thần Mặt Trời',
+          lines: [
+            'Vượt qua bao rừng rậm điệp trùng và suối sâu, Đăm San tới trước ngôi nhà rực sáng hào quang của Nữ thần Mặt Trời Yang Hruê.',
+            'Đứng dưới cầu thang vàng óng, chàng cất tiếng vang dội ngỏ lời muốn đưa Nữ thần về làm vợ để buôn làng thêm rạng rỡ.',
+            'Nữ thần Mặt Trời nhẹ nhàng khước từ: nếu ta rời bỏ bầu trời thì cây cỏ sẽ héo tàn, sông suối sẽ cạn khô khắp mặt đất.',
+            'Tiếng nàng ngân vang như suối nguồn nhắc nhở lẽ tự nhiên: ánh sáng trời cao thuộc về muôn loài chứ chẳng của riêng ai.'
+          ],
+          audio: [
+            '/src/assets/audio/khan_1_0.mp3',
+            '/src/assets/audio/khan_1_1.mp3',
+            '/src/assets/audio/khan_1_2.mp3',
+            '/src/assets/audio/khan_1_3.mp3'
+          ]
+        },
+        {
+          id: 'rung-sap-den',
+          title: 'Khúc 3: Khí phách giữa Rừng Sáp Đen',
+          lines: [
+            'Dẫu được khuyên ở lại đợi lúc trời dịu mát, Đăm San vẫn kiêu hãnh dắt gươm lên ngựa ra về ngay khi mặt trời vừa rạng.',
+            'Chàng phi ngựa thẳng vào Rừng Sáp Đen nhão lún, đất ngập dần từ đầu gối qua ngang hông rồi dâng lên tận ngực.',
+            'Trong ánh lửa bập bùng gian Gah, khúc Khan về Đăm San đi bắt Nữ thần Mặt Trời mãi ngân vang khát vọng chinh phục đại ngàn của người Ê Đê.'
+          ],
+          audio: [
+            '/src/assets/audio/khan_2_0.mp3',
+            '/src/assets/audio/khan_2_1.mp3',
+            '/src/assets/audio/khan_2_2.mp3'
+          ]
+        }
+      ];
+
+      const QUIZ_QUESTIONS = [
+        {
+          question: 'Cầu thang cái (Kmeh) trước nhà dài Ê Đê thường được chạm khắc hình ảnh đặc trưng nào?',
+          options: [
+            'Hình vầng trăng khuyết và đôi bầu sữa mẹ',
+            'Hình con rồng uốn lượn và hoa sen',
+            'Hình bánh xe nước và bông lúa chín',
+            'Hình chiếc thuyền độc mộc có mái chèo'
+          ],
+          correctIndex: 0,
+          explanation: 'Cầu thang cái luôn tạc hình trăng khuyết và đôi bầu sữa mẹ — biểu tượng thiêng liêng tôn vinh người mẹ và chế độ mẫu hệ Ê Đê.'
+        },
+        {
+          question: 'Không gian gian Gah (nửa đầu nhà dài Ê Đê) có vai trò chính là gì?',
+          options: [
+            'Kho chứa thóc lúa của cả buôn làng',
+            'Phòng khách chung, đặt bếp khách, ghế Kpan, cồng chiêng và tổ chức nghi lễ',
+            'Phòng ngủ riêng của người con gái út',
+            'Nơi dệt vải và nhuộm chàm ban ngày'
+          ],
+          correctIndex: 1,
+          explanation: 'Gian Gah là không gian công cộng của ngôi nhà dài, nơi tiếp khách, diễn tấu cồng chiêng, uống rượu cần và nghe kể sử thi Khan.'
+        },
+        {
+          question: 'Điểm nhận biết đặc sắc nhất trên áo truyền thống của nam giới Ê Đê là chi tiết nào?',
+          options: [
+            'Ống tay áo thêu hình chim hạc trắng',
+            'Mảng vải thổ cẩm màu đỏ rực dệt ngang trước ngực',
+            'Hàng khuy bạc chạy dọc từ cổ xuống gấu áo',
+            'Tà áo dài màu vàng nghệ thêu hoa văn mây'
+          ],
+          correctIndex: 1,
+          explanation: 'Áo chàm của nam giới Ê Đê nổi bật với mảng dệt ngang ngực màu đỏ rực (ktêh), tạo nét nhận diện riêng biệt trong cộng đồng các dân tộc Tây Nguyên.'
+        },
+        {
+          question: 'Chiếc ghế dài nguyên khối bằng gỗ quý đặt trong gian Gah của người Ê Đê gọi là gì?',
+          options: [
+            'Ghế Kpan',
+            'Ghế Sang',
+            'Ghế Miên',
+            'Ghế Broh'
+          ],
+          correctIndex: 0,
+          explanation: 'Ghế Kpan được đẽo liền khối từ một thân cây cổ thụ lớn, dài 10–20 mét, là biểu tượng uy tín của đại gia đình mẫu hệ.'
+        },
+        {
+          question: 'Nhạc cụ hơi truyền thống gồm 6 ống nứa gắn vào vỏ bầu khô của người Ê Đê có tên là gì?',
+          options: [
+            'Đàn T\'rưng',
+            'Khèn bầu Đinh Năm (Đing Năm)',
+            'Sáo trúc M\'nông',
+            'Kèn lá'
+          ],
+          correctIndex: 1,
+          explanation: 'Đinh Năm là nhạc cụ hơi đặc trưng của người Ê Đê, cấu tạo gồm 6 ống nứa cắm vào quả bầu khô trét sáp ong rừng.'
+        },
+        {
+          question: 'Trong chế độ mẫu hệ Ê Đê, người con nào thường giữ vai trò ở lại chăm sóc cha mẹ và kế thừa nhà dài chính?',
+          options: [
+            'Con trai trưởng',
+            'Con gái cả',
+            'Con gái út (Puă sang)',
+            'Con trai út'
+          ],
+          correctIndex: 2,
+          explanation: 'Theo tập quán mẫu hệ Ê Đê, người con gái út (Puă sang) thường ở lại ngôi nhà dài gốc để phụng dưỡng cha mẹ và kế thừa tài sản dòng họ.'
+        },
+        {
+          question: 'Tập quán kết hôn với em hoặc chị chưa lập gia đình của người bạn đời đã mất để giữ gắn kết gia tộc gọi là gì?',
+          options: [
+            'Tục Bắt vợ',
+            'Tục Nối dây (Chuê nuê)',
+            'Tục Kết nghĩa',
+            'Tục Chia của'
+          ],
+          correctIndex: 1,
+          explanation: 'Tục Nối dây (Chuê nuê) xuất phát từ tinh thần bảo vệ gia đình, giữ trọn nghĩa tình và tài sản không bị chia tán giữa hai dòng họ.'
+        },
+        {
+          question: 'Nghệ thuật hát kể sử thi truyền miệng bên bếp lửa trong đêm của người Ê Đê gọi là gì?',
+          options: [
+            'Hát Chèo',
+            'Kể Khan (Klei Khan)',
+            'Hát Then',
+            'Hát Quan họ'
+          ],
+          correctIndex: 1,
+          explanation: 'Kể Khan là nghệ thuật hát kể sử thi đặc sắc của người Ê Đê, tiêu biểu qua các thiên anh hùng ca như Đăm San, Đăm Di, Xinh Nhã.'
+        }
+      ];
+
+      /* Pure Logic Helpers (testable cleanly) */
+      function createDefaultState() {
+        return {
+          activeView: 'home',
+          activeStation: 1,
+          visitedStations: [],
+          soundEnabled: false,
+          bestQuizScore: 0,
+          activeHotspotId: LONGHOUSE_HOTSPOTS[0].id,
+          activeAttireGender: 'female',
+          activeMotifId: BROCADE_MOTIFS[0].id,
+          activeFestivalId: 'benNuoc',
+          activeMatriarchyId: MATRIARCHY_NODES[0].id,
+          activeKhanChapter: 0,
+          khanVisibleLines: 1,
+          quizIndex: 0,
+          quizScore: 0,
+          quizAnswered: null,
+          quizCompleted: false
+        };
+      }
+
+      function loadState() {
+        const base = createDefaultState();
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return base;
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed.visitedStations)) {
+            base.visitedStations = parsed.visitedStations.filter(function (id) {
+              return Number.isInteger(id) && id >= 1 && id <= 5;
+            });
+          }
+          if (typeof parsed.bestQuizScore === 'number') {
+            base.bestQuizScore = parsed.bestQuizScore;
+          }
+          if (typeof parsed.soundEnabled === 'boolean') {
+            base.soundEnabled = parsed.soundEnabled;
+          }
+          if (typeof parsed.activeStation === 'number' && parsed.activeStation >= 1 && parsed.activeStation <= 5) {
+            base.activeStation = parsed.activeStation;
+          }
+        } catch (err) {
+          /* Ignore malformed storage */
+        }
+        return base;
+      }
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify({
+            visitedStations: state.visitedStations,
+            bestQuizScore: state.bestQuizScore,
+            soundEnabled: state.soundEnabled,
+            activeStation: state.activeStation
+          }));
+        } catch (err) {
+          /* Storage unavailable */
+        }
+      }
+
+      const state = loadState();
+      let khanAutoTimer = null;
+      let audioCtx = null;
+      let khanAudio = null;
+      let khanVoiceState = { playing: false, continuous: false, chapIdx: -1, lineIdx: -1 };
+
+      function stopKhanVoice(skipRender) {
+        if (khanAudio) {
+          khanAudio.onended = null;
+          khanAudio.onerror = null;
+          try {
+            khanAudio.pause();
+            khanAudio.currentTime = 0;
+          } catch (err) {
+            /* ignore audio pause error */
+          }
+        }
+        const wasActive = khanVoiceState.playing;
+        khanVoiceState = { playing: false, continuous: false, chapIdx: -1, lineIdx: -1 };
+        if (wasActive && !skipRender && state.activeView === 'station' && state.activeStation === 5) {
+          renderStation(5);
+        }
+      }
+
+      function playKhanLine(chapIdx, lineIdx, continuous) {
+        const chap = KHAN_CHAPTERS[chapIdx];
+        if (!chap || !chap.audio || !chap.audio[lineIdx]) {
+          stopKhanVoice();
+          return;
+        }
+        stopKhanAuto();
+        if (!khanAudio) {
+          khanAudio = new Audio();
+        }
+        khanAudio.onended = null;
+        khanAudio.onerror = null;
+        try {
+          khanAudio.pause();
+        } catch (err) {
+          /* ignore */
+        }
+
+        khanVoiceState = {
+          playing: true,
+          continuous: Boolean(continuous),
+          chapIdx: chapIdx,
+          lineIdx: lineIdx
+        };
+
+        if (state.activeKhanChapter === chapIdx && state.khanVisibleLines < lineIdx + 1) {
+          state.khanVisibleLines = lineIdx + 1;
+        }
+        if (state.activeView === 'station' && state.activeStation === 5) {
+          renderStation(5);
+        }
+
+        khanAudio.src = chap.audio[lineIdx];
+        khanAudio.volume = 1.0;
+        khanAudio.currentTime = 0;
+        khanAudio.onended = function () {
+          if (khanVoiceState.continuous && lineIdx + 1 < chap.lines.length && state.activeView === 'station' && state.activeStation === 5 && state.activeKhanChapter === chapIdx) {
+            playKhanLine(chapIdx, lineIdx + 1, true);
+          } else {
+            stopKhanVoice();
+          }
+        };
+        khanAudio.onerror = function () {
+          stopKhanVoice();
+        };
+        const playPromise = khanAudio.play();
+        if (playPromise && typeof playPromise.catch === 'function') {
+          playPromise.catch(function () {
+            stopKhanVoice();
+          });
+        }
+      }
+
+      /* Web Audio API Native Synthesizer (zero external files) */
+      let masterAudioBus = null;
+
+      function getAudioContext() {
+        if (!audioCtx && (window.AudioContext || window.webkitAudioContext)) {
+          const Ctx = window.AudioContext || window.webkitAudioContext;
+          audioCtx = new Ctx();
+        }
+        if (audioCtx && audioCtx.state === 'suspended') {
+          audioCtx.resume();
+        }
+        return audioCtx;
+      }
+
+      function getMasterBus(ctx) {
+        if (!ctx) return null;
+        if (masterAudioBus) return masterAudioBus;
+        if (typeof ctx.createDynamicsCompressor === 'function') {
+          const comp = ctx.createDynamicsCompressor();
+          comp.threshold.setValueAtTime(-10, ctx.currentTime);
+          comp.knee.setValueAtTime(12, ctx.currentTime);
+          comp.ratio.setValueAtTime(6, ctx.currentTime);
+          comp.attack.setValueAtTime(0.005, ctx.currentTime);
+          comp.release.setValueAtTime(0.18, ctx.currentTime);
+          const masterGain = ctx.createGain();
+          masterGain.gain.setValueAtTime(1.35, ctx.currentTime);
+          comp.connect(masterGain);
+          masterGain.connect(ctx.destination);
+          masterAudioBus = comp;
+          return masterAudioBus;
+        }
+        return ctx.destination;
+      }
+
+      function playUiChime() {
+        if (!state.soundEnabled) return;
+        const ctx = getAudioContext();
+        if (!ctx) return;
+        const now = ctx.currentTime;
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(520, now);
+        osc.frequency.exponentialRampToValueAtTime(340, now + 0.12);
+        gain.gain.setValueAtTime(0.14, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.14);
+        osc.connect(gain);
+        gain.connect(getMasterBus(ctx));
+        osc.start(now);
+        osc.stop(now + 0.15);
+      }
+
+      function playInstrumentTone(kind) {
+        const ctx = getAudioContext();
+        if (!ctx) return;
+        const now = ctx.currentTime;
+        const outBus = getMasterBus(ctx);
+
+        if (kind === 'gong') {
+          [196, 294, 440].forEach(function (freq, idx) {
+            const osc = ctx.createOscillator();
+            const gain = ctx.createGain();
+            osc.type = idx === 0 ? 'triangle' : 'sine';
+            osc.frequency.setValueAtTime(freq, now);
+            osc.frequency.exponentialRampToValueAtTime(freq * 0.992, now + 1.6);
+            gain.gain.setValueAtTime(idx === 0 ? 0.62 : 0.28, now);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + 1.75);
+            osc.connect(gain);
+            gain.connect(outBus);
+            osc.start(now);
+            osc.stop(now + 1.8);
+          });
+        } else if (kind === 'dinhNam') {
+          [261.6, 329.6, 392].forEach(function (freq, i) {
+            const osc = ctx.createOscillator();
+            const gain = ctx.createGain();
+            osc.type = 'triangle';
+            osc.frequency.setValueAtTime(freq, now + i * 0.16);
+            gain.gain.setValueAtTime(0.001, now + i * 0.16);
+            gain.gain.linearRampToValueAtTime(0.45, now + i * 0.16 + 0.08);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.16 + 0.58);
+            osc.connect(gain);
+            gain.connect(outBus);
+            osc.start(now + i * 0.16);
+            osc.stop(now + i * 0.16 + 0.62);
+          });
+        } else if (kind === 'drum') {
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(148, now);
+          osc.frequency.exponentialRampToValueAtTime(50, now + 0.38);
+          gain.gain.setValueAtTime(0.9, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.5);
+          osc.connect(gain);
+          gain.connect(outBus);
+          osc.start(now);
+          osc.stop(now + 0.52);
+        } else if (kind === 'dinhTut') {
+          [392, 440, 523.2, 587.3].forEach(function (freq, i) {
+            const osc = ctx.createOscillator();
+            const gain = ctx.createGain();
+            osc.type = 'triangle';
+            osc.frequency.setValueAtTime(freq, now + i * 0.13);
+            gain.gain.setValueAtTime(0.42, now + i * 0.13);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.13 + 0.32);
+            osc.connect(gain);
+            gain.connect(outBus);
+            osc.start(now + i * 0.13);
+            osc.stop(now + i * 0.13 + 0.36);
+          });
+        } else {
+          [329.6, 392, 493.8].forEach(function (freq, i) {
+            const osc = ctx.createOscillator();
+            const gain = ctx.createGain();
+            osc.type = 'triangle';
+            osc.frequency.setValueAtTime(freq, now + i * 0.22);
+            gain.gain.setValueAtTime(0.48, now + i * 0.22);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.22 + 0.44);
+            osc.connect(gain);
+            gain.connect(outBus);
+            osc.start(now + i * 0.22);
+            osc.stop(now + i * 0.22 + 0.48);
+          });
+        }
+      }
+
+      /* Navigation & View Management */
+      function stopKhanAuto() {
+        if (khanAutoTimer) {
+          clearInterval(khanAutoTimer);
+          khanAutoTimer = null;
+        }
+      }
+
+      function stopAllKhanPlayback() {
+        stopKhanAuto();
+        stopKhanVoice(true);
+      }
+
+      function setView(viewName, options) {
+        stopAllKhanPlayback();
+        state.activeView = viewName;
+
+        document.querySelectorAll('.view-section').forEach(function (el) {
+          el.classList.remove('active');
+        });
+        const target = document.getElementById('view-' + viewName);
+        if (target) {
+          target.classList.add('active');
+        }
+
+        document.querySelectorAll('.nav-link').forEach(function (btn) {
+          const navTarget = btn.getAttribute('data-nav');
+          if (navTarget === viewName || (viewName === 'station' && navTarget === 'map')) {
+            btn.setAttribute('aria-current', 'page');
+          } else {
+            btn.removeAttribute('aria-current');
+          }
+        });
+
+        /* Close mobile menu */
+        const drawer = document.getElementById('mobileDrawer');
+        const mobileBtn = document.getElementById('mobileMenuBtn');
+        if (drawer && mobileBtn) {
+          drawer.classList.remove('open');
+          mobileBtn.setAttribute('aria-expanded', 'false');
+        }
+
+        if (viewName === 'map') {
+          renderMapProgress();
+        } else if (viewName === 'station') {
+          renderStation(state.activeStation);
+        } else if (viewName === 'complete') {
+          renderCompletion();
+        } else if (viewName === 'quiz') {
+          renderQuiz();
+        }
+
+        if (!options || !options.noScroll) {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+      }
+
+      function markStationVisited(stationId) {
+        if (state.visitedStations.indexOf(stationId) === -1) {
+          state.visitedStations.push(stationId);
+          state.visitedStations.sort(function (a, b) { return a - b; });
+          saveState();
+        }
+      }
+
+      function openStation(stationId) {
+        state.activeStation = stationId;
+        markStationVisited(stationId);
+        saveState();
+        playUiChime();
+        setView('station');
+      }
+
+      function resetAllProgress() {
+        state.visitedStations = [];
+        state.activeStation = 1;
+        saveState();
+        renderMapProgress();
+        playUiChime();
+      }
+
+      /* Sound Toggle UI */
+      function syncSoundUI() {
+        const btn = document.getElementById('soundToggleBtn');
+        const label = document.getElementById('soundStatusLabel');
+        const w1 = document.getElementById('soundWave1');
+        const w2 = document.getElementById('soundWave2');
+        if (!btn || !label) return;
+        btn.setAttribute('aria-pressed', state.soundEnabled ? 'true' : 'false');
+        label.textContent = state.soundEnabled ? 'Âm thanh: Bật' : 'Âm thanh: Tắt';
+        if (w1) w1.style.opacity = state.soundEnabled ? '1' : '0.25';
+        if (w2) w2.style.opacity = state.soundEnabled ? '1' : '0.25';
+      }
+
+      /* Render Journey Map Progress & Rail */
+      function renderMapProgress() {
+        const count = state.visitedStations.length;
+        const pct = Math.round((count / 5) * 100);
+        const progressText = document.getElementById('mapProgressText');
+        const progressBar = document.getElementById('mapProgressBar');
+        const progressFill = document.getElementById('mapProgressFill');
+        const progressHint = document.getElementById('mapProgressHint');
+        const completeBtn = document.getElementById('viewCompleteShortcutBtn');
+
+        if (progressText) progressText.textContent = count + ' / 5 trạm';
+        if (progressBar) progressBar.setAttribute('aria-valuenow', String(count));
+        if (progressFill) progressFill.style.width = pct + '%';
+
+        if (count === 5) {
+          if (progressHint) progressHint.textContent = 'Đã hoàn thành cả 5 trạm văn hóa!';
+          if (completeBtn) completeBtn.style.display = 'inline-block';
+        } else {
+          if (progressHint) progressHint.textContent = 'Còn ' + (5 - count) + ' trạm chưa khám phá';
+          if (completeBtn) completeBtn.style.display = 'none';
+        }
+
+        document.querySelectorAll('.map-station-btn').forEach(function (btn) {
+          const id = Number(btn.getAttribute('data-station'));
+          const visited = state.visitedStations.indexOf(id) !== -1;
+          btn.classList.toggle('visited', visited);
+          const statusEl = btn.querySelector('[data-pin-status]');
+          if (statusEl) {
+            statusEl.textContent = visited ? '✓ Đã khám phá' : 'Chưa khám phá';
+          }
+        });
+
+        const rail = document.getElementById('stationRail');
+        if (rail) {
+          rail.innerHTML = STATIONS_DATA.map(function (st) {
+            const visited = state.visitedStations.indexOf(st.id) !== -1;
+            return (
+              '<button type="button" class="rail-card ' + (visited ? 'visited' : '') + '" data-open-station="' + st.id + '">' +
+                '<div class="rail-card-top">' +
+                  '<span class="tabular-nums">Trạm 0' + st.id + '</span>' +
+                  '<span class="rail-card-status">' + (visited ? '✓ Đã khám phá' : 'Mở trạm →') + '</span>' +
+                '</div>' +
+                '<div class="rail-card-title">' + st.title + '</div>' +
+              '</button>'
+            );
+          }).join('');
+
+          rail.querySelectorAll('[data-open-station]').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+              openStation(Number(btn.getAttribute('data-open-station')));
+            });
+          });
+        }
+      }
+
+      /* Render Active Station & Its Specific Interactive Module */
+      function renderStation(stationId) {
+        const station = STATIONS_DATA.find(function (s) { return s.id === stationId; }) || STATIONS_DATA[0];
+        const container = document.getElementById('stationDynamicContent');
+        const breadcrumb = document.getElementById('stationBreadcrumb');
+        const nextBtnLabel = document.getElementById('nextStationBtnLabel');
+        const bottomNextBtn = document.getElementById('bottomNextStationBtn');
+        const prevBtn = document.getElementById('prevStationBtn');
+
+        if (breadcrumb) {
+          breadcrumb.textContent = 'Trạm ' + station.id + ' / 5 · ' + state.visitedStations.length + ' trạm đã khám phá';
+        }
+
+        const isLast = station.id === 5;
+        const allDone = state.visitedStations.length === 5;
+        const nextText = isLast
+          ? (allDone ? 'Hoàn thành hành trình' : 'Xem tổng kết hành trình')
+          : 'Trạm tiếp theo';
+
+        if (nextBtnLabel) nextBtnLabel.textContent = nextText;
+        if (bottomNextBtn) bottomNextBtn.textContent = nextText + ' →';
+        if (prevBtn) {
+          prevBtn.disabled = station.id === 1;
+          prevBtn.style.opacity = station.id === 1 ? '0.45' : '1';
+        }
+
+        const figurePortraitClass = station.id === 2 ? 'portrait' : '';
+        const imageSrc = station.id === 2 ? ATTIRE_DATA[state.activeAttireGender].image : station.image;
+        const imageAlt = station.id === 2 ? ATTIRE_DATA[state.activeAttireGender].imageAlt : station.imageAlt;
+        const imageCaption = station.id === 2 ? ATTIRE_DATA[state.activeAttireGender].caption : station.caption;
+
+        const heroHtml =
+          '<div class="station-hero-grid">' +
+            '<figure class="museum-figure">' +
+              '<div class="museum-figure-frame ' + figurePortraitClass + '">' +
+                '<img id="stationMainImg" src="' + imageSrc + '" alt="' + imageAlt + '" onerror="this.style.display=\'none\';this.nextElementSibling.style.display=\'flex\'" />' +
+                '<div class="img-fallback">' +
+                  '<svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 12L12 4l9 8"/><path d="M5 10v8h14v-8"/></svg>' +
+                  '<p style="margin:10px 0 0;font-size:0.9rem;">Minh họa: ' + station.title + '</p>' +
+                '</div>' +
+              '</div>' +
+              '<figcaption id="stationMainCaption">' + imageCaption + '</figcaption>' +
+            '</figure>' +
+            '<div class="station-intro-col">' +
+              '<p class="section-kicker tabular-nums">Trạm 0' + station.id + ' · Di sản văn hóa Ê Đê</p>' +
+              '<h2 id="station-heading" class="section-title">' + station.title + '</h2>' +
+              '<p class="station-ede-term">' + station.edeTerm + '</p>' +
+              '<div class="station-lead-prose">' +
+                station.paragraphs.map(function (p) { return '<p>' + p + '</p>'; }).join('') +
+              '</div>' +
+            '</div>' +
+          '</div>';
+
+        const factsHtml =
+          '<div class="facts-section">' +
+            '<h3 class="sub-heading">Thông tin thú vị</h3>' +
+            '<div class="facts-grid">' +
+              station.facts.map(function (f, idx) {
+                return (
+                  '<article class="fact-card">' +
+                    '<span class="fact-index tabular-nums">Điểm nhấn 0' + (idx + 1) + '</span>' +
+                    '<h4>' + f.title + '</h4>' +
+                    '<p>' + f.text + '</p>' +
+                  '</article>'
+                );
+              }).join('') +
+            '</div>' +
+          '</div>';
+
+        const galleryItems = STATION_GALLERIES[station.id] || [];
+        const galleryColsClass = galleryItems.length === 4 ? ' cols-2' : '';
+        const galleryHtml =
+          '<section class="doc-gallery-section" aria-label="Tư liệu ảnh chụp thực tế của trạm">' +
+            '<div class="doc-gallery-header">' +
+              '<h3 class="sub-heading" style="margin:0;">Ảnh chụp tư liệu thực tế</h3>' +
+              '<p class="doc-gallery-note">Tư liệu bảo tàng &amp; ảnh thực địa đã xác minh nguồn văn hóa Ê Đê</p>' +
+            '</div>' +
+            '<div class="doc-gallery-grid' + galleryColsClass + '">' +
+              galleryItems.map(function (item) {
+                if (item.type === 'notice') {
+                  return (
+                    '<div class="archival-notice-card" role="note">' +
+                      '<span class="archival-notice-badge">' +
+                        '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">' +
+                          '<circle cx="12" cy="12" r="10"></circle>' +
+                          '<line x1="12" y1="8" x2="12" y2="12"></line>' +
+                          '<line x1="12" y1="16" x2="12.01" y2="16"></line>' +
+                        '</svg>' +
+                        '<span>' + item.tag + '</span>' +
+                      '</span>' +
+                      '<h4>' + item.title + '</h4>' +
+                      '<p>' + item.reason + '</p>' +
+                    '</div>'
+                  );
+                }
+                return (
+                  '<figure class="doc-photo-card">' +
+                    '<div class="doc-photo-media ' + (item.portrait ? 'portrait' : '') + '">' +
+                      '<img src="' + item.src + '" alt="' + item.alt + '" decoding="sync" onerror="this.style.display=\'none\'" />' +
+                    '</div>' +
+                    '<figcaption class="doc-photo-body">' +
+                      '<span class="doc-photo-tag">' + item.tag + '</span>' +
+                      '<p class="doc-photo-caption">' + item.caption + '</p>' +
+                      '<div class="doc-photo-source">' + item.source + '</div>' +
+                    '</figcaption>' +
+                  '</figure>'
+                );
+              }).join('') +
+            '</div>' +
+          '</section>';
+
+        let interactiveHtml = '';
+        if (station.id === 1) interactiveHtml = buildStation1Lab();
+        if (station.id === 2) interactiveHtml = buildStation2Lab();
+        if (station.id === 3) interactiveHtml = buildStation3Lab();
+        if (station.id === 4) interactiveHtml = buildStation4Lab();
+        if (station.id === 5) interactiveHtml = buildStation5Lab();
+
+        if (container) {
+          container.innerHTML = heroHtml + factsHtml + galleryHtml + interactiveHtml;
+          bindStationLabEvents(station.id);
+        }
+      }
+
+      /* Station 1 Lab: Longhouse Interactive Blueprint */
+      function buildStation1Lab() {
+        const activeSpot = LONGHOUSE_HOTSPOTS.find(function (h) { return h.id === state.activeHotspotId; }) || LONGHOUSE_HOTSPOTS[0];
+        return (
+          '<section class="interactive-lab" aria-label="Khám phá kiến trúc nhà dài Ê Đê">' +
+            '<div class="lab-header">' +
+              '<div>' +
+                '<h3>Mặt cắt minh họa kiến trúc Nhà dài (Sang Mdrŏng)</h3>' +
+                '<p class="lab-instruction">Nhấn vào từng điểm nhấn trên sơ đồ hoặc nút bên dưới để tìm hiểu công năng kiến trúc.</p>' +
+              '</div>' +
+            '</div>' +
+            '<div class="blueprint-layout">' +
+              '<div class="blueprint-canvas">' +
+                '<svg viewBox="0 0 640 310" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sơ đồ mặt cắt nhà dài Ê Đê với các điểm tương tác">' +
+                  '<rect width="640" height="310" rx="6" fill="#f7f0e1"/>' +
+                  '<line x1="24" y1="268" x2="616" y2="268" stroke="#7c5b40" stroke-width="2"/>' +
+                  /* Stilts */
+                  '<g stroke="#4f2f1c" stroke-width="6">' +
+                    '<line x1="120" y1="210" x2="120" y2="268"/><line x1="195" y1="210" x2="195" y2="268"/>' +
+                    '<line x1="275" y1="210" x2="275" y2="268"/><line x1="365" y1="210" x2="365" y2="268"/>' +
+                    '<line x1="455" y1="210" x2="455" y2="268"/><line x1="545" y1="210" x2="545" y2="268"/>' +
+                  '</g>' +
+                  /* Porch & Floor */
+                  '<rect x="75" y="196" width="490" height="14" fill="#8b5a36" stroke="#3d2416" stroke-width="1.5"/>' +
+                  /* Body walls */
+                  '<rect x="145" y="122" width="415" height="74" fill="#684128" stroke="#3d2416" stroke-width="1.5"/>' +
+                  /* Interior Gah vs Ok divider */
+                  '<line x1="340" y1="122" x2="340" y2="196" stroke="#f1e4cc" stroke-width="2" stroke-dasharray="4 3"/>' +
+                  '<rect x="155" y="132" width="176" height="58" fill="#52321e" opacity="0.7"/>' +
+                  '<rect x="348" y="132" width="204" height="58" fill="#3f2515" opacity="0.75"/>' +
+                  /* Kpan long bench inside Gah */
+                  '<rect x="172" y="176" width="136" height="9" rx="2" fill="#d9a441"/>' +
+                  /* Hearth fire in Ok */
+                  '<polygon points="435,186 445,164 455,186" fill="#c94b28"/>' +
+                  /* Steep thatched roof */
+                  '<polygon points="118,128 340,34 585,128" fill="#b48a4e" stroke="#4f2f1c" stroke-width="2"/>' +
+                  '<line x1="150" y1="115" x2="555" y2="115" stroke="#856130" stroke-width="1.2" opacity="0.5"/>' +
+                  /* Two front staircases */
+                  '<line x1="50" y1="268" x2="96" y2="198" stroke="#3d2416" stroke-width="7" stroke-linecap="round"/>' +
+                  '<line x1="92" y1="268" x2="128" y2="200" stroke="#7c5032" stroke-width="5" stroke-linecap="round"/>' +
+                  /* Labels */
+                  '<text x="242" y="154" text-anchor="middle" fill="#f8efe0" font-size="13" font-weight="700">GIAN GAH</text>' +
+                  '<text x="450" y="154" text-anchor="middle" fill="#f8efe0" font-size="13" font-weight="700">GIAN ÔK</text>' +
+                  '<text x="108" y="188" text-anchor="middle" fill="#3d2416" font-size="11" font-weight="600">Adrĭng</text>' +
+                  /* Clickable SVG Hotspots */
+                  '<g class="svg-hotspot" data-hotspot="cau-thang-cai" tabindex="0" role="button" aria-label="Điểm nhấn 1: Cầu thang cái"><circle cx="62" cy="244" r="14" fill="' + (activeSpot.id === 'cau-thang-cai' ? '#9c2b23' : '#26160d') + '" stroke="#fffaf0" stroke-width="2"/><text x="62" y="248" text-anchor="middle" fill="#fffaf0" font-size="11" font-weight="700">1</text></g>' +
+                  '<g class="svg-hotspot" data-hotspot="cau-thang-duc" tabindex="0" role="button" aria-label="Điểm nhấn 2: Cầu thang đực"><circle cx="108" cy="244" r="14" fill="' + (activeSpot.id === 'cau-thang-duc' ? '#9c2b23' : '#26160d') + '" stroke="#fffaf0" stroke-width="2"/><text x="108" y="248" text-anchor="middle" fill="#fffaf0" font-size="11" font-weight="700">2</text></g>' +
+                  '<g class="svg-hotspot" data-hotspot="san-san" tabindex="0" role="button" aria-label="Điểm nhấn 3: Sân sàn Adrĭng"><circle cx="110" cy="202" r="14" fill="' + (activeSpot.id === 'san-san' ? '#9c2b23' : '#26160d') + '" stroke="#fffaf0" stroke-width="2"/><text x="110" y="206" text-anchor="middle" fill="#fffaf0" font-size="11" font-weight="700">3</text></g>' +
+                  '<g class="svg-hotspot" data-hotspot="gian-gah" tabindex="0" role="button" aria-label="Điểm nhấn 4: Gian Gah"><circle cx="242" cy="134" r="14" fill="' + (activeSpot.id === 'gian-gah' ? '#9c2b23' : '#26160d') + '" stroke="#fffaf0" stroke-width="2"/><text x="242" y="138" text-anchor="middle" fill="#fffaf0" font-size="11" font-weight="700">4</text></g>' +
+                  '<g class="svg-hotspot" data-hotspot="ghe-kpan" tabindex="0" role="button" aria-label="Điểm nhấn 5: Ghế dài Kpan"><circle cx="242" cy="180" r="14" fill="' + (activeSpot.id === 'ghe-kpan' ? '#9c2b23' : '#26160d') + '" stroke="#fffaf0" stroke-width="2"/><text x="242" y="184" text-anchor="middle" fill="#fffaf0" font-size="11" font-weight="700">5</text></g>' +
+                  '<g class="svg-hotspot" data-hotspot="gian-ok" tabindex="0" role="button" aria-label="Điểm nhấn 6: Gian Ôk và bếp lửa riêng"><circle cx="450" cy="175" r="14" fill="' + (activeSpot.id === 'gian-ok' ? '#9c2b23' : '#26160d') + '" stroke="#fffaf0" stroke-width="2"/><text x="450" y="179" text-anchor="middle" fill="#fffaf0" font-size="11" font-weight="700">6</text></g>' +
+                '</svg>' +
+                '<div class="hotspot-buttons-row">' +
+                  LONGHOUSE_HOTSPOTS.map(function (h, i) {
+                    return '<button type="button" class="hotspot-chip-btn ' + (h.id === activeSpot.id ? 'active' : '') + '" data-hotspot-btn="' + h.id + '">' + (i + 1) + '. ' + h.name + '</button>';
+                  }).join('') +
+                '</div>' +
+              '</div>' +
+              '<div class="detail-box" aria-live="polite">' +
+                '<div class="detail-box-kicker">' + activeSpot.role + '</div>' +
+                '<h4>' + activeSpot.name + '</h4>' +
+                '<p>' + activeSpot.desc + '</p>' +
+              '</div>' +
+            '</div>' +
+          '</section>'
+        );
+      }
+
+      /* Station 2 Lab: Attire Gender Toggle & Brocade Motifs */
+      function buildStation2Lab() {
+        const current = ATTIRE_DATA[state.activeAttireGender];
+        const motif = BROCADE_MOTIFS.find(function (m) { return m.id === state.activeMotifId; }) || BROCADE_MOTIFS[0];
+        return (
+          '<section class="interactive-lab" aria-label="Khám phá trang phục nam và nữ Ê Đê">' +
+            '<div class="lab-header">' +
+              '<div>' +
+                '<h3>Đối chiếu trang phục Nam &amp; Nữ Ê Đê</h3>' +
+                '<p class="lab-instruction">Chuyển đổi để quan sát hình ảnh trang phục và khám phá ý nghĩa hoa văn thổ cẩm.</p>' +
+              '</div>' +
+              '<div class="segmented-tabs" role="tablist" aria-label="Chọn trang phục">' +
+                '<button type="button" class="seg-btn ' + (state.activeAttireGender === 'female' ? 'active' : '') + '" role="tab" aria-selected="' + (state.activeAttireGender === 'female') + '" data-attire="female">Trang phục Nữ</button>' +
+                '<button type="button" class="seg-btn ' + (state.activeAttireGender === 'male' ? 'active' : '') + '" role="tab" aria-selected="' + (state.activeAttireGender === 'male') + '" data-attire="male">Trang phục Nam</button>' +
+              '</div>' +
+            '</div>' +
+            '<div class="attire-grid">' +
+              '<figure class="museum-figure" style="box-shadow:none;">' +
+                '<div class="museum-figure-frame portrait">' +
+                  '<img src="' + current.image + '" alt="' + current.imageAlt + '" onerror="this.style.display=\'none\'" />' +
+                '</div>' +
+                '<figcaption>' + current.caption + '</figcaption>' +
+              '</figure>' +
+              '<div>' +
+                '<h4 style="font-family:var(--font-display);font-size:1.3rem;margin:0 0 8px 0;color:var(--bg-wood-deep);">' + current.label + '</h4>' +
+                '<div class="attire-parts-list">' +
+                  current.parts.map(function (pt) {
+                    return '<div class="attire-part"><strong>' + pt.title + '</strong><span>' + pt.desc + '</span></div>';
+                  }).join('') +
+                '</div>' +
+                '<div class="motif-showcase">' +
+                  '<strong style="font-size:0.92rem;color:var(--bg-wood-deep);">Soi hoa văn thổ cẩm Ktêh</strong>' +
+                  '<div class="motif-grid">' +
+                    BROCADE_MOTIFS.map(function (m) {
+                      return '<button type="button" class="motif-btn ' + (m.id === motif.id ? 'active' : '') + '" data-motif="' + m.id + '">' + m.svg + '<span style="display:block;margin-top:6px;font-size:0.8rem;font-weight:600;color:var(--bg-wood-deep);">' + m.name + '</span></button>';
+                    }).join('') +
+                  '</div>' +
+                  '<p style="margin:12px 0 0;font-size:0.9rem;color:var(--text-muted);"><strong>' + motif.name + ':</strong> ' + motif.meaning + '</p>' +
+                '</div>' +
+              '</div>' +
+            '</div>' +
+          '</section>'
+        );
+      }
+
+      /* Station 3 Lab: Instruments & Festivals */
+      function buildStation3Lab() {
+        const fest = FESTIVALS_DATA[state.activeFestivalId] || FESTIVALS_DATA.benNuoc;
+        return (
+          '<section class="interactive-lab" aria-label="Thư viện nhạc cụ và lễ hội Ê Đê">' +
+            '<div class="lab-header">' +
+              '<div>' +
+                '<h3>Thư viện nhạc cụ &amp; Không gian lễ hội</h3>' +
+                '<p class="lab-instruction">Nhấn "Nghe âm sắc" để thưởng thức âm thanh mô phỏng bằng bộ tổng hợp âm thanh trình duyệt.</p>' +
+              '</div>' +
+            '</div>' +
+            '<div class="instruments-grid">' +
+              INSTRUMENTS_DATA.map(function (ins) {
+                return (
+                  '<article class="instrument-card" id="inst-card-' + ins.id + '">' +
+                    '<div class="instrument-media' + (ins.portrait ? ' portrait' : '') + '">' +
+                      '<img src="' + ins.image + '" alt="' + ins.imageAlt + '" decoding="sync" />' +
+                    '</div>' +
+                    '<div class="instrument-card-body">' +
+                      '<div>' +
+                        '<span class="instrument-type">' + ins.type + '</span>' +
+                        '<h4>' + ins.name + '</h4>' +
+                        '<p>' + ins.desc + '</p>' +
+                      '</div>' +
+                      '<div class="instrument-source">' + ins.source + '</div>' +
+                      '<button type="button" class="btn-play-tone" data-play-instrument="' + ins.id + '" data-tone="' + ins.tone + '">' +
+                        '<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>' +
+                        '<span>Nghe âm sắc</span>' +
+                      '</button>' +
+                    '</div>' +
+                  '</article>'
+                );
+              }).join('') +
+            '</div>' +
+            '<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px;">' +
+              '<h4 style="font-family:var(--font-display);font-size:1.2rem;margin:0;color:var(--bg-wood-deep);">Các lễ hội truyền thống tiêu biểu</h4>' +
+              '<div class="segmented-tabs" role="tablist" aria-label="Chọn lễ hội Ê Đê">' +
+                '<button type="button" class="seg-btn ' + (state.activeFestivalId === 'benNuoc' ? 'active' : '') + '" data-festival="benNuoc">Lễ Cúng Bến Nước</button>' +
+                '<button type="button" class="seg-btn ' + (state.activeFestivalId === 'luaMoi' ? 'active' : '') + '" data-festival="luaMoi">Lễ Mừng Lúa Mới</button>' +
+                '<button type="button" class="seg-btn ' + (state.activeFestivalId === 'sucKhoe' ? 'active' : '') + '" data-festival="sucKhoe">Lễ Cúng Sức Khỏe</button>' +
+              '</div>' +
+            '</div>' +
+            '<div class="festival-panel" aria-live="polite">' +
+              '<div class="festival-layout">' +
+                '<figure class="festival-figure">' +
+                  '<div class="festival-media">' +
+                    '<img src="' + fest.image + '" alt="' + fest.imageAlt + '" decoding="sync" />' +
+                  '</div>' +
+                  '<figcaption class="festival-figcaption">' +
+                    fest.caption +
+                    '<strong>' + fest.source + '</strong>' +
+                  '</figcaption>' +
+                '</figure>' +
+                '<div>' +
+                  '<div style="font-size:0.82rem;color:var(--brocade-red);font-weight:600;margin-bottom:6px;">' + fest.timing + '</div>' +
+                  '<h5 style="font-family:var(--font-display);font-size:1.24rem;margin:0 0 10px 0;color:var(--bg-wood-deep);">' + fest.title + '</h5>' +
+                  '<p style="margin:0;font-size:0.95rem;color:var(--text-main);line-height:1.7;">' + fest.desc + '</p>' +
+                '</div>' +
+              '</div>' +
+            '</div>' +
+          '</section>'
+        );
+      }
+
+      /* Station 4 Lab: Matriarchy Interactive Diagram */
+      function buildStation4Lab() {
+        const activeNode = MATRIARCHY_NODES.find(function (n) { return n.id === state.activeMatriarchyId; }) || MATRIARCHY_NODES[0];
+        return (
+          '<section class="interactive-lab" aria-label="Sơ đồ chế độ mẫu hệ và phong tục Ê Đê">' +
+            '<div class="lab-header">' +
+              '<div>' +
+                '<h3>Sơ đồ minh họa chế độ mẫu hệ &amp; Luật tục Ê Đê</h3>' +
+                '<p class="lab-instruction">Chọn từng thành tố trong cấu trúc dòng tộc để xem giải thích chi tiết.</p>' +
+              '</div>' +
+            '</div>' +
+            '<div class="matriarchy-layout">' +
+              '<div class="matriarchy-svg-wrap">' +
+                '<svg viewBox="0 0 560 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sơ đồ cấu trúc chế độ mẫu hệ người Ê Đê">' +
+                  '<rect width="560" height="300" rx="6" fill="#f7f0e1"/>' +
+                  /* Connecting lines */
+                  '<line x1="280" y1="68" x2="120" y2="152" stroke="#8a6345" stroke-width="2" stroke-dasharray="5 4"/>' +
+                  '<line x1="280" y1="68" x2="280" y2="152" stroke="#8a6345" stroke-width="2"/>' +
+                  '<line x1="280" y1="68" x2="440" y2="152" stroke="#8a6345" stroke-width="2" stroke-dasharray="5 4"/>' +
+                  '<line x1="180" y1="242" x2="280" y2="180" stroke="#8a6345" stroke-width="1.8"/>' +
+                  '<line x1="380" y1="242" x2="280" y2="180" stroke="#8a6345" stroke-width="1.8"/>' +
+                  /* Central Top Node: Họ mẹ */
+                  '<g class="svg-hotspot" data-matriarchy="ho-me" tabindex="0" role="button" aria-label="Họ mẹ Juê">' +
+                    '<rect x="190" y="24" width="180" height="48" rx="8" fill="' + (activeNode.id === 'ho-me' ? '#9c2b23' : '#26160d') + '"/>' +
+                    '<text x="280" y="53" text-anchor="middle" fill="#fffaf0" font-size="13" font-weight="700">Họ mẹ (Juê)</text>' +
+                  '</g>' +
+                  /* Middle Row */
+                  '<g class="svg-hotspot" data-matriarchy="bat-chong" tabindex="0" role="button" aria-label="Lễ hỏi và Ở rể">' +
+                    '<rect x="40" y="130" width="160" height="46" rx="8" fill="' + (activeNode.id === 'bat-chong' ? '#9c2b23' : '#543422') + '"/>' +
+                    '<text x="120" y="158" text-anchor="middle" fill="#fffaf0" font-size="12.5" font-weight="600">Lễ hỏi &amp; Ở rể</text>' +
+                  '</g>' +
+                  '<g class="svg-hotspot" data-matriarchy="con-gai-ut" tabindex="0" role="button" aria-label="Con gái út thừa kế">' +
+                    '<rect x="205" y="130" width="150" height="46" rx="8" fill="' + (activeNode.id === 'con-gai-ut' ? '#9c2b23' : '#b57c1c') + '"/>' +
+                    '<text x="280" y="158" text-anchor="middle" fill="#fffaf0" font-size="12.5" font-weight="700">Con gái út giữ nhà</text>' +
+                  '</g>' +
+                  '<g class="svg-hotspot" data-matriarchy="noi-day" tabindex="0" role="button" aria-label="Tục Nối dây">' +
+                    '<rect x="360" y="130" width="160" height="46" rx="8" fill="' + (activeNode.id === 'noi-day' ? '#9c2b23' : '#543422') + '"/>' +
+                    '<text x="440" y="158" text-anchor="middle" fill="#fffaf0" font-size="12.5" font-weight="600">Tục Nối dây</text>' +
+                  '</g>' +
+                  /* Bottom Node: Luật tục */
+                  '<g class="svg-hotspot" data-matriarchy="luat-tuc" tabindex="0" role="button" aria-label="Luật tục Klei Biê">' +
+                    '<rect x="155" y="224" width="250" height="48" rx="8" fill="' + (activeNode.id === 'luat-tuc' ? '#9c2b23' : '#2f4f38') + '"/>' +
+                    '<text x="280" y="253" text-anchor="middle" fill="#fffaf0" font-size="13" font-weight="700">Luật tục Klei Biê / Klei Dŭê</text>' +
+                  '</g>' +
+                '</svg>' +
+                '<div class="hotspot-buttons-row">' +
+                  MATRIARCHY_NODES.map(function (n) {
+                    return '<button type="button" class="hotspot-chip-btn ' + (n.id === activeNode.id ? 'active' : '') + '" data-matriarchy-btn="' + n.id + '">' + n.title + '</button>';
+                  }).join('') +
+                '</div>' +
+              '</div>' +
+              '<div class="detail-box" aria-live="polite">' +
+                '<div class="detail-box-kicker">' + activeNode.subtitle + '</div>' +
+                '<h4>' + activeNode.title + '</h4>' +
+                '<p>' + activeNode.desc + '</p>' +
+              '</div>' +
+            '</div>' +
+            '<div class="yang-grid">' +
+              '<div class="yang-card"><strong>Yang Hruê</strong><span>Thần Mặt Trời — nguồn ánh sáng và sức mạnh tối cao.</span></div>' +
+              '<div class="yang-card"><strong>Yang Êa</strong><span>Thần Nước — bảo hộ bến nước và dòng suối buôn làng.</span></div>' +
+              '<div class="yang-card"><strong>Yang Mdei</strong><span>Thần Lúa — ban mùa màng trĩu hạt trên nương rẫy.</span></div>' +
+              '<div class="yang-card"><strong>Yang Sang</strong><span>Thần Nhà — chở che bình an cho gia đình dưới mái nhà dài.</span></div>' +
+            '</div>' +
+          '</section>'
+        );
+      }
+
+      /* Station 5 Lab: Interactive Khan Storytelling Theater */
+      function buildStation5Lab() {
+        const chap = KHAN_CHAPTERS[state.activeKhanChapter] || KHAN_CHAPTERS[0];
+        const visibleCount = Math.min(state.khanVisibleLines, chap.lines.length);
+        const shownLines = chap.lines.slice(0, visibleCount);
+        const hasMore = visibleCount < chap.lines.length;
+        const isSpeakingThisChap = khanVoiceState.playing && khanVoiceState.chapIdx === state.activeKhanChapter;
+
+        return (
+          '<section class="khan-theater" aria-label="Không gian kể Khan bằng chữ và giọng đọc">' +
+            '<div class="lab-header">' +
+              '<div>' +
+                '<h3>Đêm Kể Khan Bên Bếp Lửa (Trích Đăm San đi bắt Nữ thần Mặt Trời)</h3>' +
+                '<p class="lab-instruction">Chọn từng khúc trích đoạn "Đăm San đi bắt Nữ thần Mặt Trời" và nhấn "Nghe diễn xướng" để lắng nghe giọng đọc trầm ấm vang vọng bên bếp lửa gian Gah.</p>' +
+              '</div>' +
+              '<div class="segmented-tabs" role="tablist" aria-label="Chọn trích đoạn sử thi">' +
+                KHAN_CHAPTERS.map(function (c, idx) {
+                  return '<button type="button" class="seg-btn ' + (idx === state.activeKhanChapter ? 'active' : '') + '" data-khan-chap="' + idx + '">Khúc ' + (idx + 1) + '</button>';
+                }).join('') +
+              '</div>' +
+            '</div>' +
+            '<div class="khan-scroll-stage" aria-live="polite">' +
+              '<div style="font-size:0.82rem;letter-spacing:0.06em;color:var(--ochre-light);text-transform:uppercase;margin-bottom:12px;">' + chap.title + '</div>' +
+              shownLines.map(function (line, i) {
+                const isLineSpeaking = isSpeakingThisChap && khanVoiceState.lineIdx === i;
+                return (
+                  '<div class="khan-line-row ' + (isLineSpeaking ? 'speaking' : '') + '">' +
+                    '<p class="khan-line ' + (i === shownLines.length - 1 ? 'current' : '') + '">' + line + '</p>' +
+                    '<button type="button" class="khan-line-audio-btn ' + (isLineSpeaking ? 'is-playing' : '') + '" data-khan-speak-line="' + i + '" aria-label="' + (isLineSpeaking ? 'Dừng đọc câu ' + (i + 1) : 'Nghe giọng đọc câu ' + (i + 1)) + '">' +
+                      '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+                        '<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>' +
+                        '<path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>' +
+                      '</svg>' +
+                      '<span>' + (isLineSpeaking ? 'Đang đọc' : 'Nghe') + '</span>' +
+                    '</button>' +
+                  '</div>'
+                );
+              }).join('') +
+            '</div>' +
+            '<div class="khan-controls">' +
+              '<div class="khan-btn-group">' +
+                '<button type="button" class="btn-primary" id="khanVoicePlayBtn">' +
+                  '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+                    (isSpeakingThisChap && khanVoiceState.continuous
+                      ? '<rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect>'
+                      : '<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>') +
+                  '</svg>' +
+                  '<span>' + (isSpeakingThisChap && khanVoiceState.continuous ? 'Dừng diễn xướng' : 'Nghe diễn xướng (có giọng đọc)') + '</span>' +
+                '</button>' +
+                '<button type="button" class="btn-hero-ghost" id="khanNextLineBtn" ' + (hasMore ? '' : 'disabled style="opacity:0.5;cursor:default;"') + '>' +
+                  (hasMore ? 'Kể tiếp câu sau' : 'Đã hết trích đoạn') +
+                '</button>' +
+                '<button type="button" class="btn-hero-ghost" id="khanResetBtn">Đọc lại từ đầu</button>' +
+              '</div>' +
+              '<span class="tabular-nums" style="font-size:0.86rem;color:rgba(248,239,224,0.82);">Câu ' + visibleCount + ' / ' + chap.lines.length + '</span>' +
+            '</div>' +
+            '<div class="khan-voice-meta">' +
+              '<span>Giọng đọc mô phỏng nghệ nhân Pô Khan (giọng nam trầm ấm, nhịp điệu khoan thai trong không gian nhà dài) — nhấn "Nghe" ở từng câu để nghe lại.</span>' +
+            '</div>' +
+            '<div class="khan-glossary">' +
+              '<div><strong>Pô Khan</strong><span>Nghệ nhân hát kể sử thi truyền miệng</span></div>' +
+              '<div><strong>Yang Hruê</strong><span>Nữ thần Mặt Trời rực rỡ trên trời cao</span></div>' +
+              '<div><strong>Đăm Par Kvây</strong><span>Người bạn hiền hết lòng can ngăn Đăm San</span></div>' +
+              '<div><strong>Rừng Sáp Đen</strong><span>Miền đất nhão lún thử thách người anh hùng</span></div>' +
+            '</div>' +
+          '</section>'
+        );
+      }
+
+      /* Bind Events inside Station Labs */
+      function bindStationLabEvents(stationId) {
+        if (stationId === 1) {
+          document.querySelectorAll('[data-hotspot], [data-hotspot-btn]').forEach(function (el) {
+            const id = el.getAttribute('data-hotspot') || el.getAttribute('data-hotspot-btn');
+            el.addEventListener('click', function () {
+              state.activeHotspotId = id;
+              playUiChime();
+              renderStation(1);
+            });
+            if (el.hasAttribute('data-hotspot')) {
+              el.addEventListener('keydown', function (e) {
+                if (e.key === 'Enter' || e.key === ' ') {
+                  e.preventDefault();
+                  state.activeHotspotId = id;
+                  renderStation(1);
+                }
+              });
+            }
+          });
+        } else if (stationId === 2) {
+          document.querySelectorAll('[data-attire]').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+              state.activeAttireGender = btn.getAttribute('data-attire');
+              playUiChime();
+              renderStation(2);
+            });
+          });
+          document.querySelectorAll('[data-motif]').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+              state.activeMotifId = btn.getAttribute('data-motif');
+              playUiChime();
+              renderStation(2);
+            });
+          });
+        } else if (stationId === 3) {
+          document.querySelectorAll('[data-play-instrument]').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+              const id = btn.getAttribute('data-play-instrument');
+              const tone = btn.getAttribute('data-tone');
+              if (!state.soundEnabled) {
+                state.soundEnabled = true;
+                saveState();
+                syncSoundUI();
+              }
+              playInstrumentTone(tone);
+              document.querySelectorAll('.instrument-card').forEach(function (c) { c.classList.remove('playing'); });
+              const card = document.getElementById('inst-card-' + id);
+              if (card) {
+                card.classList.add('playing');
+                setTimeout(function () { card.classList.remove('playing'); }, 900);
+              }
+            });
+          });
+          document.querySelectorAll('[data-festival]').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+              state.activeFestivalId = btn.getAttribute('data-festival');
+              playUiChime();
+              renderStation(3);
+            });
+          });
+        } else if (stationId === 4) {
+          document.querySelectorAll('[data-matriarchy], [data-matriarchy-btn]').forEach(function (el) {
+            const id = el.getAttribute('data-matriarchy') || el.getAttribute('data-matriarchy-btn');
+            el.addEventListener('click', function () {
+              state.activeMatriarchyId = id;
+              playUiChime();
+              renderStation(4);
+            });
+          });
+        } else if (stationId === 5) {
+          document.querySelectorAll('[data-khan-chap]').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+              stopAllKhanPlayback();
+              state.activeKhanChapter = Number(btn.getAttribute('data-khan-chap'));
+              state.khanVisibleLines = 1;
+              playUiChime();
+              renderStation(5);
+            });
+          });
+          document.querySelectorAll('[data-khan-speak-line]').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+              const lineIdx = Number(btn.getAttribute('data-khan-speak-line'));
+              if (khanVoiceState.playing && khanVoiceState.chapIdx === state.activeKhanChapter && khanVoiceState.lineIdx === lineIdx) {
+                stopKhanVoice();
+              } else {
+                playKhanLine(state.activeKhanChapter, lineIdx, false);
+              }
+            });
+          });
+          const voicePlayBtn = document.getElementById('khanVoicePlayBtn');
+          if (voicePlayBtn) {
+            voicePlayBtn.addEventListener('click', function () {
+              if (khanVoiceState.playing && khanVoiceState.continuous && khanVoiceState.chapIdx === state.activeKhanChapter) {
+                stopKhanVoice();
+                return;
+              }
+              const chap = KHAN_CHAPTERS[state.activeKhanChapter];
+              let startIdx = 0;
+              if (state.khanVisibleLines > 1 && state.khanVisibleLines < chap.lines.length) {
+                startIdx = state.khanVisibleLines - 1;
+              } else if (state.khanVisibleLines >= chap.lines.length) {
+                state.khanVisibleLines = 1;
+                startIdx = 0;
+              }
+              playKhanLine(state.activeKhanChapter, startIdx, true);
+            });
+          }
+          const nextLineBtn = document.getElementById('khanNextLineBtn');
+          if (nextLineBtn) {
+            nextLineBtn.addEventListener('click', function () {
+              const chap = KHAN_CHAPTERS[state.activeKhanChapter];
+              if (state.khanVisibleLines < chap.lines.length) {
+                const newIdx = state.khanVisibleLines;
+                state.khanVisibleLines += 1;
+                playKhanLine(state.activeKhanChapter, newIdx, false);
+              }
+            });
+          }
+          const resetBtn = document.getElementById('khanResetBtn');
+          if (resetBtn) {
+            resetBtn.addEventListener('click', function () {
+              stopAllKhanPlayback();
+              state.khanVisibleLines = 1;
+              renderStation(5);
+            });
+          }
+        }
+      }
+
+      /* Completion View */
+      function renderCompletion() {
+        const list = document.getElementById('completeChecklist');
+        if (!list) return;
+        list.innerHTML = STATIONS_DATA.map(function (st) {
+          const visited = state.visitedStations.indexOf(st.id) !== -1;
+          return (
+            '<li>' +
+              '<span><strong>Trạm 0' + st.id + ':</strong> ' + st.title + '</span>' +
+              '<span style="font-weight:600;color:' + (visited ? 'var(--forest-moss)' : 'var(--text-muted)') + ';">' +
+                (visited ? '✓ Đã hoàn thành' : 'Chưa ghé thăm') +
+              '</span>' +
+            '</li>'
+          );
+        }).join('');
+      }
+
+      /* Knowledge Quiz */
+      function renderQuiz() {
+        const shell = document.getElementById('quizShell');
+        if (!shell) return;
+
+        if (state.quizCompleted) {
+          const total = QUIZ_QUESTIONS.length;
+          const pct = Math.round((state.quizScore / total) * 100);
+          let titleMsg = 'Người bạn đồng hành cùng đại ngàn';
+          if (state.quizScore >= 7) titleMsg = 'Học giả am tường văn hóa Ê Đê';
+          else if (state.quizScore >= 5) titleMsg = 'Người lữ hành tinh tế';
+
+          shell.innerHTML =
+            '<div style="text-align:center;padding:12px 0;">' +
+              '<p class="section-kicker">Kết quả thử thách kiến thức</p>' +
+              '<h3 class="section-title" style="font-size:2rem;">' + titleMsg + '</h3>' +
+              '<p style="font-size:1.15rem;margin:12px 0 8px;" class="tabular-nums">Điểm số của bạn: <strong style="color:var(--brocade-red);font-size:1.5rem;">' + state.quizScore + ' / ' + total + '</strong> (' + pct + '%)</p>' +
+              '<p style="color:var(--text-muted);margin:0 0 26px;" class="tabular-nums">Kỷ lục cao nhất đã lưu: ' + state.bestQuizScore + ' / ' + total + '</p>' +
+              '<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">' +
+                '<button type="button" class="btn-primary" id="quizRetryBtn">Chơi lại từ đầu</button>' +
+                '<button type="button" class="btn-secondary" id="quizToMapBtn">Quay về bản đồ</button>' +
+              '</div>' +
+            '</div>';
+
+          document.getElementById('quizRetryBtn').addEventListener('click', function () {
+            state.quizIndex = 0;
+            state.quizScore = 0;
+            state.quizAnswered = null;
+            state.quizCompleted = false;
+            renderQuiz();
+          });
+          document.getElementById('quizToMapBtn').addEventListener('click', function () {
+            setView('map');
+          });
+          return;
+        }
+
+        const q = QUIZ_QUESTIONS[state.quizIndex];
+        const letters = ['A', 'B', 'C', 'D'];
+        const answered = state.quizAnswered !== null;
+        const isCorrect = answered && state.quizAnswered === q.correctIndex;
+
+        shell.innerHTML =
+          '<div class="quiz-meta-bar tabular-nums">' +
+            '<span>Câu hỏi ' + (state.quizIndex + 1) + ' / ' + QUIZ_QUESTIONS.length + '</span>' +
+            '<span>Điểm hiện tại: ' + state.quizScore + '</span>' +
+          '</div>' +
+          '<h3 class="quiz-question-title">' + q.question + '</h3>' +
+          '<div class="quiz-options">' +
+            q.options.map(function (opt, idx) {
+              let cls = 'quiz-option-btn';
+              if (answered) {
+                if (idx === q.correctIndex) cls += ' correct';
+                else if (idx === state.quizAnswered) cls += ' wrong';
+              }
+              return (
+                '<button type="button" class="' + cls + '" data-quiz-opt="' + idx + '" ' + (answered ? 'disabled' : '') + '>' +
+                  '<span class="quiz-letter">' + letters[idx] + '.</span>' +
+                  '<span>' + opt + '</span>' +
+                '</button>'
+              );
+            }).join('') +
+          '</div>' +
+          '<div class="quiz-feedback ' + (answered ? ('show ' + (isCorrect ? 'is-correct' : 'is-wrong')) : '') + '" aria-live="polite">' +
+            (answered ? (
+              '<span class="quiz-feedback-status">' + (isCorrect ? '✓ Chính xác!' : '✕ Chưa chính xác — Đáp án đúng là ' + letters[q.correctIndex]) + '</span>' +
+              '<p style="margin:0 0 14px;font-size:0.92rem;">' + q.explanation + '</p>' +
+              '<button type="button" class="btn-primary" id="quizNextBtn">' +
+                (state.quizIndex + 1 < QUIZ_QUESTIONS.length ? 'Câu tiếp theo →' : 'Xem tổng kết điểm →') +
+              '</button>'
+            ) : '') +
+          '</div>';
+
+        shell.querySelectorAll('[data-quiz-opt]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            if (state.quizAnswered !== null) return;
+            const picked = Number(btn.getAttribute('data-quiz-opt'));
+            state.quizAnswered = picked;
+            if (picked === q.correctIndex) {
+              state.quizScore += 1;
+              if (state.quizScore > state.bestQuizScore) {
+                state.bestQuizScore = state.quizScore;
+                saveState();
+              }
+            }
+            playUiChime();
+            renderQuiz();
+          });
+        });
+
+        const nextBtn = document.getElementById('quizNextBtn');
+        if (nextBtn) {
+          nextBtn.addEventListener('click', function () {
+            if (state.quizIndex + 1 < QUIZ_QUESTIONS.length) {
+              state.quizIndex += 1;
+              state.quizAnswered = null;
+            } else {
+              state.quizCompleted = true;
+            }
+            renderQuiz();
+          });
+        }
+      }
+
+      /* Global Event Bindings */
+      function initEvents() {
+        document.querySelectorAll('[data-nav]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            playUiChime();
+            setView(btn.getAttribute('data-nav'));
+          });
+        });
+
+        document.getElementById('startJourneyBtn').addEventListener('click', function () {
+          playUiChime();
+          setView('map');
+        });
+
+        document.getElementById('openAboutBtn').addEventListener('click', function () {
+          playUiChime();
+          setView('about');
+        });
+
+        document.getElementById('soundToggleBtn').addEventListener('click', function () {
+          state.soundEnabled = !state.soundEnabled;
+          saveState();
+          syncSoundUI();
+          if (state.soundEnabled) playUiChime();
+        });
+
+        document.getElementById('mobileMenuBtn').addEventListener('click', function () {
+          const drawer = document.getElementById('mobileDrawer');
+          const expanded = drawer.classList.toggle('open');
+          this.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+        });
+
+        document.querySelectorAll('.map-station-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            openStation(Number(btn.getAttribute('data-station')));
+          });
+        });
+
+        document.getElementById('resetProgressMapBtn').addEventListener('click', resetAllProgress);
+
+        document.getElementById('viewCompleteShortcutBtn').addEventListener('click', function () {
+          setView('complete');
+        });
+
+        document.getElementById('backToMapBtn').addEventListener('click', function () {
+          playUiChime();
+          setView('map');
+        });
+
+        document.getElementById('bottomBackMapBtn').addEventListener('click', function () {
+          playUiChime();
+          setView('map');
+        });
+
+        document.getElementById('prevStationBtn').addEventListener('click', function () {
+          if (state.activeStation > 1) {
+            openStation(state.activeStation - 1);
+          }
+        });
+
+        function handleNextStation() {
+          if (state.activeStation < 5) {
+            openStation(state.activeStation + 1);
+          } else {
+            playUiChime();
+            setView('complete');
+          }
+        }
+
+        document.getElementById('nextStationBtn').addEventListener('click', handleNextStation);
+        document.getElementById('bottomNextStationBtn').addEventListener('click', handleNextStation);
+
+        document.getElementById('restartJourneyBtn').addEventListener('click', function () {
+          resetAllProgress();
+          setView('map');
+        });
+      }
+
+      /* Initialize */
+      syncSoundUI();
+      initEvents();
+      renderMapProgress();
+
+      const urlParams = new URLSearchParams(window.location.search);
+      if (urlParams.get('autostart') === '1') {
+        setView('map', { noScroll: true });
+      }
+    })();
+  </script>
+</body>
+</html>
